@@ -1,7 +1,9 @@
 **[Home](https://github.com/asanetargoss/HardcoreAlchemy/wiki)**
 
-**[About the Pack](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Introduction)**
+**[About the Pack](https://github.com/asanetargoss/HardcoreAlchemy/wiki/About-The-Pack)**
 
-**[Dry Feature List](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Hardcore-Alchemy-Mod-Features)**
+**[Dry Feature List](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Dry-Feature-List)**
 
 **[Known Issues](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Known-Issues)**
+
+**[Introduction](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Introduction)**
