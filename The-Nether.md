@@ -1,0 +1,9 @@
+After a few nights, you may begin to wonder if there is more to life than making a modest living off of nature. Perhaps you yearn to eventually transcend yourself from the constant fear of death, or find a break from the tedium of the mundane world.
+
+The Nether is an unusually dangerous place. They call it the world of the dead for more than one reason. Countless creatures have been known to roam the netherrack hills. However, if your goal is to build a transmutation table, you shouldn't have to stay in the Nether long. The reward is great: the ability to freely transform any mundane, inorganic material into another.
+
+If you explore a Nether Fortress, blaze rods are a rewarding prize. They are a fantastic brewing upgrade from vinteum dust, and essential in many magical devices. Blaze rod-powered heating coils are especially convenient! The coils, when given a redstone signal, will protect indoor crops from death in winter.
+
+Perhaps someday, you will be able to truly preserve your legacy. But for now, you can only delay your demise. If you are lucky, you may find a lifeblood crystal in a Nether Fortress. These are incredibly precious; using them will permanently increase your maximum life. If you have difficulty finding a crystal, you may be better off crafting your own. A ghast tear and a bucket filled with life essence will be needed alongside a few other ingredients.
+
+While it is possible to craft a map and seek out your old home, spawn drift can make it impractical. By crafting an ender chest and alchemical bags, you can preserve items in dimensional holes which transcend time and space, so if your life ever comes to an inconvenient end, you will be able to re-craft these devices and retrieve the items left inside. However, getting the ingredients needed to craft the alchemical bags is no easy feat.
