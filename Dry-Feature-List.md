@@ -1,3 +1,5 @@
+Below is a dry description of all the features provided from the Hardcore Alchemy mod itself:
+
 Acquiring a morph requires a specific number of kills. Morphs are still acquired by picking up the ghosts which spawn from dead mobs. Ghosts will not spawn if the player has lost their ability to morph. The player starts as human and has the ability to morph by default at the start of each spawn.
 
 Humanity bar is added to a player's HUD. It decreases over time while the player is in a morph, and increases very slowly while the player is not in a morph. Humanity also decreases when eating rotten flesh, chorus fruit, or wither apples from Ad Inferos. It increases slightly when eating a golden apple (test feature; may be removed). If a player's humanity drops to zero, the player becomes stuck in a morph. Eating the corresponding food enough to bring humanity down to zero results in zombie, enderman, and wither skeleton morphs respectively, unless the player eats rotten flesh as a morph, in which case they keep their current morph. The player's humanity is reset at each spawn.
