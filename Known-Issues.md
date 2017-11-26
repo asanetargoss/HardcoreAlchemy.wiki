@@ -1,4 +1,4 @@
-Please submit all bugs/crashes/suggestions to the Hardcore Alchemy issue tracker, regardless of which mod they come from. Do not submit reports to other modders unless they have released a 1.10 version of their mod within the last month.
+Please submit all bugs/crashes/suggestions to the Hardcore Alchemy issue tracker, regardless of which mod they come from. Do not submit reports to other modders unless they have released a 1.10 version of their mod within the last two months.
 
 The following bugs affect gameplay significantly, so you should be aware of them. There are other bugs too besides this list and I will try to fix them if I can, but no guarantees:
 
