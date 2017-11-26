@@ -7,3 +7,7 @@
 **[Known Issues](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Known-Issues)**
 
 **[Introduction](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Introduction)**
+
+**[Settling In](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Settling-In)**
+
+**[The Nether](https://github.com/asanetargoss/HardcoreAlchemy/wiki/The-Nether)**
