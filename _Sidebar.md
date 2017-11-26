@@ -11,3 +11,5 @@
 **[Settling In](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Settling-In)**
 
 **[The Nether](https://github.com/asanetargoss/HardcoreAlchemy/wiki/The-Nether)**
+
+**[Exploring the Arcane](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Exploring-The-Arcane)**
