@@ -3,6 +3,7 @@ This wiki is going to be where I put the contents of what will eventually be an 
 Explore the sidebar for the guide book's contents.
 
 [Modpack version 0.2.1 download](http://www.mediafire.com/file/be4if5vdk1ar10r/Hardcore_Alchemy_0.2.1.zip)
+
 SHA-256: 7cd585134ab944eff969d9ab15b7dd0fb7b8efa5758d85e07f3a194a333b2b3e
 
 Mod list:
