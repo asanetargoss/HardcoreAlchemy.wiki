@@ -1,6 +1,6 @@
 This wiki is going to be where I put the contents of what will eventually be an in-game book. Pretend you just crafted the book with dirt.
 
-Explore the sidebar for the guide book's contents.
+I recommend reading the "About the Pack" section to get a feel about what this pack is about.
 
 Please note the modpack is an exported [MultiMC](https://multimc.org/) instance.
 
