@@ -16,7 +16,7 @@ All mobs except for bosses are assigned a random level based on what chunk they 
 
 When a player attacks a leveled mob or vice-versa, the one with the higher level gives more damage and receives less damage. Player level does not affect PvP.
 
-Entity AI has been modified so that mobs decide whether or not to target players based on their current morph. For example, wolves will target players that are morphed as sheep. The metamorph config option "disable_morph_disguise" must be set to true for this feature to work properly.
+Entity AI has been modified so that mobs decide whether or not to target players based on their current morph. For example, wolves will target players that are morphed as sheep. The metamorph config option "disable_morph_disguise" must be set to true for this feature to work properly. (the modpack has this config option changed)
 
 Beds now require a silk touch axe to harvest, otherwise they drop nothing.
 
