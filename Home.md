@@ -4,7 +4,9 @@ Explore the sidebar for the guide book's contents.
 
 Please note the modpack is an exported [MultiMC](https://multimc.org/) instance.
 
-The Minetweaker script broke when I removed some mods last minute, so I need to re-upload the pack. Stay tuned!
+[Hardcore Alchemy 0.2.1 Pack Download](http://www.mediafire.com/file/8j937n1og97gc2i/Hardcore_Alchemy_0.2.1.zip)
+
+SHA-256: 5591e832d6d5f6a43f9c34ca889817f036f362ca18b4d5f38dc19d037b2cc437
 
 Mod list:
 * [Ad Inferos](https://minecraft.curseforge.com/projects/ad-inferos) by superdextor
