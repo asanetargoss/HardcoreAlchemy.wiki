@@ -20,7 +20,7 @@ Mod list:
 * [Better Builder's Wands](https://minecraft.curseforge.com/projects/better-builders-wands) by Portablejim
 * [Better Than Mending](https://minecraft.curseforge.com/projects/better-than-mending) by legobmw99
 * [Blood Magic](https://minecraft.curseforge.com/projects/blood-magic) by WayOfTime
-* [Bloodmoon] (https://minecraft.curseforge.com/projects/bloodmoon) by Lumien
+* [Bloodmoon](https://minecraft.curseforge.com/projects/bloodmoon) by Lumien
 * [Bonemealable babies](https://minecraft.curseforge.com/projects/bonemealable-babies) by Xbony2
 * [Chameleon Creepers](https://minecraft.curseforge.com/projects/chameleon-creepers) by Vel0cityX
 * [ColorUtility](https://minecraft.curseforge.com/projects/colorutility) by Axer
