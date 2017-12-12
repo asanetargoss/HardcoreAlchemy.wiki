@@ -2,7 +2,10 @@ This wiki is going to be where I put the contents of what will eventually be an 
 
 I recommend reading the "About the Pack" section to get a feel about what this pack is about.
 
-Please note the modpack is an exported [MultiMC](https://multimc.org/) instance.
+Technical Notes:
+* The modpack is an exported [MultiMC](https://multimc.org/) instance.
+* The default memory allocation is 2.3GB. It can go lower, but I'm not sure how much. High render distances may require additional RAM.
+* The animated textures in this pack do affect framerate. I recommend disabling mipmapping or increasing framerate by 50%.
 
 [Hardcore Alchemy 0.2.1 Pack Download](http://www.mediafire.com/file/8j937n1og97gc2i/Hardcore_Alchemy_0.2.1.zip)
 
