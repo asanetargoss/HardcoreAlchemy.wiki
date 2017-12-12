@@ -2,7 +2,7 @@ This wiki is going to be where I put the contents of what will eventually be an 
 
 Explore the sidebar for the guide book's contents.
 
-Please note the modpack is a MultiMC instance.
+Please note the modpack is an exported MultiMC instance.
 
 [Hardcore Alchemy Modpack version 0.2.1 download](http://www.mediafire.com/file/be4if5vdk1ar10r/Hardcore_Alchemy_0.2.1.zip)
 
