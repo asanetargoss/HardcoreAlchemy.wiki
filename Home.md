@@ -7,9 +7,9 @@ Technical Notes:
 * The default memory allocation is 2.3GB. It can go lower, but I'm not sure how much. High render distances may require additional RAM.
 * The animated textures in this pack do affect framerate. I recommend disabling mipmapping or increasing framerate by 50%.
 
-[Hardcore Alchemy 0.2.1 Pack Download](http://www.mediafire.com/file/8j937n1og97gc2i/Hardcore_Alchemy_0.2.1.zip)
+[Hardcore Alchemy Pack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
-SHA-256: 5591e832d6d5f6a43f9c34ca889817f036f362ca18b4d5f38dc19d037b2cc437
+Version 0.2.1 SHA-256: 5591e832d6d5f6a43f9c34ca889817f036f362ca18b4d5f38dc19d037b2cc437
 
 Mod list:
 * [Ad Inferos](https://minecraft.curseforge.com/projects/ad-inferos) by superdextor
