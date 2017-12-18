@@ -5,7 +5,7 @@ I recommend reading the "About the Pack" section to get a feel about what this p
 Technical Notes:
 * The modpack is an exported [MultiMC](https://multimc.org/) instance.
 * The default memory allocation is 2.3GB. It can go lower, but I'm not sure how much. High render distances may require additional RAM.
-* The animated textures in this pack do affect framerate. I recommend disabling mipmapping or increasing framerate to 50% above screen refresh rate.
+* The animated textures in this pack do affect framerate. I recommend disabling mipmapping or increasing FPS to 50% above screen refresh rate.
 * Development is focused on singleplayer for now.
 
 **Important:** In accordance with the GPL, FoamFix is made available as a separate download. You will need to download FoamFix and put it in the /mods folder of your modpack instance in order for the modpack to function properly at the given memory setting.
