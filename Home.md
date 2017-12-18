@@ -8,9 +8,11 @@ Technical Notes:
 * The animated textures in this pack do affect framerate. I recommend disabling mipmapping or increasing framerate by 50%.
 * Development is focused on singleplayer for now.
 
+*Important:* In accordance with the GPL, FoamFix is made available as a separate download. You will need to download FoamFix and put it in the /mods folder of your modpack instance in order for the modpack to function properly at the given memory setting.
+
 [Hardcore Alchemy Pack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
-Version 0.2.1 SHA-256: 5591e832d6d5f6a43f9c34ca889817f036f362ca18b4d5f38dc19d037b2cc437
+Version 0.2.1 SHA-256: 952bd43d5c409430d62249f11703fcd4d3030ef153a79cc1949c2712a13a0f5b
 
 Mod list:
 * [Ad Inferos](https://minecraft.curseforge.com/projects/ad-inferos) by superdextor
@@ -45,7 +47,7 @@ Mod list:
 * [Extra Alchemy](https://minecraft.curseforge.com/projects/extra-alchemy) by zabi94
 * [Farming for Blockheads](https://minecraft.curseforge.com/projects/farming-for-blockheads) by BlayTheNinth
 * [Fast Leaf Decay](https://minecraft.curseforge.com/projects/fast-leaf-decay) by Olafski
-* [FoamFix](http://asie.pl/) by asiekierka
+* [FoamFix](http://asie.pl/) by asiekierka (provided as separate download)
 * [Shadowfacts' Forgelin](https://minecraft.curseforge.com/projects/shadowfacts-forgelin) by shadowfacsmc
 * [Guide-API](https://minecraft.curseforge.com/projects/guide-api) by TehNut
 * [Hardcore Alchemy](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
