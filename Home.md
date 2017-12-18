@@ -8,7 +8,7 @@ Technical Notes:
 * The animated textures in this pack do affect framerate. I recommend disabling mipmapping or increasing framerate by 50%.
 * Development is focused on singleplayer for now.
 
-*Important:* In accordance with the GPL, FoamFix is made available as a separate download. You will need to download FoamFix and put it in the /mods folder of your modpack instance in order for the modpack to function properly at the given memory setting.
+**Important:** In accordance with the GPL, FoamFix is made available as a separate download. You will need to download FoamFix and put it in the /mods folder of your modpack instance in order for the modpack to function properly at the given memory setting.
 
 [Hardcore Alchemy Pack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
