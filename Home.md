@@ -13,7 +13,9 @@ Technical Notes:
 [Hardcore Alchemy Pack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
 **SHA-256:**
+
 **Version 0.2.1** 952bd43d5c409430d62249f11703fcd4d3030ef153a79cc1949c2712a13a0f5b
+
 **foamfix-0.7.3-anarchy** 14562e51189a10e24883c40ac2eb2adaaa40159118b6c9c110565f2d6c611a38
 
 Mod list:
