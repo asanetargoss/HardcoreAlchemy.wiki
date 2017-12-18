@@ -6,6 +6,7 @@ Technical Notes:
 * The modpack is an exported [MultiMC](https://multimc.org/) instance.
 * The default memory allocation is 2.3GB. It can go lower, but I'm not sure how much. High render distances may require additional RAM.
 * The animated textures in this pack do affect framerate. I recommend disabling mipmapping or increasing framerate by 50%.
+* Development is focused on singleplayer for now.
 
 [Hardcore Alchemy Pack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
