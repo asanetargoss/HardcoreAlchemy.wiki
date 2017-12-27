@@ -1,4 +1,4 @@
-This wiki is going to be where I put the contents of what will eventually be an in-game book. Pretend you just crafted the book with dirt.
+This wiki is going to be where I put the contents of what will be an in-game book in the upcoming 0.3.0 release.
 
 I recommend reading the "About the Pack" section to get a feel about what this pack is about.
 
