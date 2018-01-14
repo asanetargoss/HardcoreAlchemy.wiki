@@ -65,6 +65,7 @@ Mod list:
 * [Jon's Useless Mod](https://minecraft.curseforge.com/projects/jons-useless-mod) by Jon
 * [Just Enough Resources](https://minecraft.curseforge.com/projects/just-enough-resources-jer) by Way2muchnoise
 * [Keyboard Wizard](https://minecraft.curseforge.com/projects/keyboard-wizard) by mrnerdy42
+* [Klee Slabs](https://minecraft.curseforge.com/projects/kleeslabs) by BlayTheNinth
 * [Life Drain](https://minecraft.curseforge.com/projects/life-drain) by WolfieWaffle
 * [Mantle](https://minecraft.curseforge.com/projects/mantle) by Slime Knights
 * [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
