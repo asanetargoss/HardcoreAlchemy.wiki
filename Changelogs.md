@@ -1,0 +1,1 @@
+[0.3.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/changelogs/0.3.0)

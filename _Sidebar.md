@@ -1,5 +1,7 @@
 **[Home](https://github.com/asanetargoss/HardcoreAlchemy/wiki)**
 
+**[Changelogs](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelogs)**
+
 **[About the Pack](https://github.com/asanetargoss/HardcoreAlchemy/wiki/About-The-Pack)**
 
 **[Dry Feature List](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Dry-Feature-List)**
