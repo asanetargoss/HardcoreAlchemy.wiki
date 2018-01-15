@@ -21,4 +21,4 @@
 * Reduce the amount of screen clutter while in the incorporeal form from Dissolution
 * Fixed hunger and Tough As Nails thirst decreasing while incorporeal
 * Made hard the default difficulty level for new worlds
-* Added the ability to interact with a crop without harvesting it by holding a stick in your hand (fixes issue with right click to harvest and Unique Crops)
+* Added the ability to interact with a crop without harvesting it by holding a stick in your hand (fixes issue with Harvestcraft's right click to harvest and Unique Crops)
