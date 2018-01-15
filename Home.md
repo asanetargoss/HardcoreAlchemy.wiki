@@ -58,7 +58,7 @@ Mod list:
 * [Guide-API](https://minecraft.curseforge.com/projects/guide-api) by TehNut
 * [Hardcore Alchemy](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
 * [Hwyla](https://minecraft.curseforge.com/projects/hwyla) by TehNut
-* Iberia ([custom build used](https://github.com/asanetargoss/iberia/releases) ([original](https://minecraft.curseforge.com/projects/iberia) by gibraltarMC)
+* Iberia ([custom build used](https://github.com/asanetargoss/iberia/releases)) ([original](https://minecraft.curseforge.com/projects/iberia) by gibraltarMC)
 * [Inventory Tweaks](https://minecraft.curseforge.com/projects/inventory-tweaks) by Kobata
 * [Iron Backpacks](https://minecraft.curseforge.com/projects/iron-backpacks) by gr8pefish
 * [Item Scroller](https://minecraft.curseforge.com/projects/item-scroller) by masa
