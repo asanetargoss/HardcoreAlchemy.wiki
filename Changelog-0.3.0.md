@@ -11,6 +11,7 @@
 * Added crafting recipe for the Book of the Alchemist from ProjectE (the mod's WIP in-game guide)
 * Added the mod KleeSlabs (better slab breaking)
 * Fixed player morph sounds not working when switching dimensions (new custom Metamorph build)
+* Added recipe for filling a bucket with life essence using demon will obtained by a player
 
 ## Hardcore Alchemy Mod
 * Added a guide for the modpack, craftable with two pieces of dirt.
