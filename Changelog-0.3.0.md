@@ -17,8 +17,8 @@
 * Added a guide for the modpack, craftable with two pieces of dirt.
 * Added dietary restriction values for Unique Crops, Ad Inferos, and Village Box
 * Made some permanent morphs not have the need for thirst
-* Fixed broken Harvestcraft config option cropsDropSeeds=true (no more cheesing crop growth by planting and harvesting seeds!)
+* Fixed broken HarvestCraft config option cropsDropSeeds=true (no more cheesing crop growth by planting and harvesting seeds!)
 * Reduce the amount of screen clutter while in the incorporeal form from Dissolution
 * Fixed hunger and Tough As Nails thirst decreasing while incorporeal
 * Made hard the default difficulty level for new worlds
-* Added the ability to interact with a crop without harvesting it by holding a stick in your hand (fixes issue with Harvestcraft's right click to harvest and Unique Crops)
+* Added the ability to interact with a crop without harvesting it by holding a stick in your hand (fixes issue with HarvestCraft's right click to harvest and Unique Crops)
