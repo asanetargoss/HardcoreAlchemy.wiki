@@ -2,7 +2,7 @@
 * Movement mode while incorporeal form from dissolution has been changed to make it easier for players to move over lava
 * Ex Nihilo hammers no longer bypass Iberia's hard stone challenge (Iberia has been updated to an unofficial version containing the needed fix)
 * First step of Ex Nihilo ore hammering now requires crafting with the ore, so harvesting ore with a pickaxe is now required
-* Ex Nihilo has been updated to a new unofficial version with a possible fix to a crash involving barrels. The unofficial version also contains a fix which allows for properly removing default hammer and barrel crafting recipes.
+* Ex Nihilo has been updated to a new unofficial version with a possible fix to a crash involving crucibles. The unofficial version also contains a fix which allows for properly removing default hammer and barrel crafting recipes.
 * Reduced distances between respawns (Iberia)
 * Adjusted the digging speeds on various pickaxes when digging hard stone from Iberia (Iberia has been updated to an unofficial version to make this enhancement possible)
 * Made it so coins from Village Box are no longer dropped randomly, and instead are crafted with copper ore
