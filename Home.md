@@ -46,7 +46,7 @@ Mod list:
 * [Embers](https://minecraft.curseforge.com/projects/embers) by elucent
 * [Lapis Stays in the Enchanting Table](https://minecraft.curseforge.com/projects/lapis-stays-in-the-enchanting-table) by csb987
 * [Ender Zoo](https://minecraft.curseforge.com/projects/ender-zoo) by CrazyPants
-* [Ex Nihilo Omnia](https://minecraft.curseforge.com/projects/ex-nihilo-omnia) by Raven2396
+* Ex Nihilo Omnia ([custom build used](https://github.com/asanetargoss/ExNihiloOmnia/releases)) ([original](https://minecraft.curseforge.com/projects/ex-nihilo-omnia) by Raven2396)
 * [ExpandedBonemeal](https://minecraft.curseforge.com/projects/expandedbonemeal) by josephcsible
 * [Extra Alchemy](https://minecraft.curseforge.com/projects/extra-alchemy) by zabi94
 * [Farming for Blockheads](https://minecraft.curseforge.com/projects/farming-for-blockheads) by BlayTheNinth
@@ -56,7 +56,7 @@ Mod list:
 * [Guide-API](https://minecraft.curseforge.com/projects/guide-api) by TehNut
 * [Hardcore Alchemy](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
 * [Hwyla](https://minecraft.curseforge.com/projects/hwyla) by TehNut
-* [Iberia](https://minecraft.curseforge.com/projects/iberia) by gibraltarMC
+* Iberia ([custom build used](https://github.com/asanetargoss/iberia/releases) ([original](https://minecraft.curseforge.com/projects/iberia) by gibraltarMC)
 * [Inventory Tweaks](https://minecraft.curseforge.com/projects/inventory-tweaks) by Kobata
 * [Iron Backpacks](https://minecraft.curseforge.com/projects/iron-backpacks) by gr8pefish
 * [Item Scroller](https://minecraft.curseforge.com/projects/item-scroller) by masa
@@ -70,7 +70,7 @@ Mod list:
 * [Mantle](https://minecraft.curseforge.com/projects/mantle) by Slime Knights
 * [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
 * [Meme In A Bottle](https://minecraft.curseforge.com/projects/meme-in-a-bottle) by Mrbysco
-* Metamorph ([custom version used](https://github.com/asanetargoss/metamorph)) ([original](https://minecraft.curseforge.com/projects/metamorph) by mchorse aka horsewithnoname)
+* Metamorph ([custom build used](https://github.com/asanetargoss/metamorph/releases)) ([original](https://minecraft.curseforge.com/projects/metamorph) by mchorse aka horsewithnoname)
 * [ModTweaker](https://minecraft.curseforge.com/projects/modtweaker) by jaredlll08
 * [MTLib](https://minecraft.curseforge.com/projects/mtlib) by jaredlll08
 * [Mystical Agriculture](https://minecraft.curseforge.com/projects/mystical-agriculture) by BlakeBr0
@@ -78,7 +78,7 @@ Mod list:
 * [New World Order](https://minecraft.curseforge.com/projects/new-world-order) by djsrv
 * [Not Enough Potions](https://minecraft.curseforge.com/projects/not-enough-potions) by Tmtravlr
 * [Not Enough Wands](https://minecraft.curseforge.com/projects/not-enough-wands) by romelo333
-* Nutrition ([custom version used](https://github.com/asanetargoss/Nutrition)) ([original](https://github.com/WesCook/Nutrition) by WesCook)
+* Nutrition ([custom build used](https://github.com/asanetargoss/Nutrition/releases)) ([original](https://github.com/WesCook/Nutrition) by WesCook)
 * [Pam's Harvestcraft](https://minecraft.curseforge.com/projects/pams-harvestcraft) by MatrexsVigil and Rhodox
 * [Potion Core](https://minecraft.curseforge.com/projects/potion-core) by Tmtravlr
 * [ProjectE](https://minecraft.curseforge.com/projects/projecte) by sinkillerj
