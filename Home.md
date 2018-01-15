@@ -1,4 +1,4 @@
-This wiki is going to be where I put the contents of what will be an in-game book in the upcoming 0.3.0 release.
+This wiki contains the contents of the in-game guidebook for the latest modpack release.
 
 I recommend reading the "About the Pack" section to get a feel about what this pack is about.
 
@@ -13,6 +13,8 @@ Technical Notes:
 [Hardcore Alchemy Pack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
 **SHA-256:**
+
+**Version 0.3.0** f4f27b943802c461d114f283fc0a44d975265a00dde5fcde9900ef18c74162c0
 
 **Version 0.2.1** 952bd43d5c409430d62249f11703fcd4d3030ef153a79cc1949c2712a13a0f5b
 
