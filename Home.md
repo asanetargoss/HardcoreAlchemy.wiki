@@ -1,4 +1,4 @@
-This wiki contains the contents of the in-game guidebook for the latest modpack release.
+This wiki contains the contents of the in-game guidebook for the latest modpack release, as well as additional modpack information.
 
 I recommend reading the "About the Pack" section to get a feel about what this pack is about.
 
