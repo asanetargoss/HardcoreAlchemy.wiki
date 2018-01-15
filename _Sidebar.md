@@ -2,16 +2,20 @@
 
 **[Changelogs](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelogs)**
 
-**[About the Pack](https://github.com/asanetargoss/HardcoreAlchemy/wiki/About-The-Pack)**
+**Modpack Info**
 
-**[Dry Feature List](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Dry-Feature-List)**
+- [About the Pack](https://github.com/asanetargoss/HardcoreAlchemy/wiki/About-The-Pack)
 
-**[Known Issues](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Known-Issues)**
+- [Dry Feature List](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Dry-Feature-List)
 
-**[Introduction](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Introduction)**
+- [Known Issues](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Known-Issues)
 
-**[Settling In](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Settling-In)**
+**Guide**
 
-**[The Nether](https://github.com/asanetargoss/HardcoreAlchemy/wiki/The-Nether)**
+- [Introduction](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Introduction)
 
-**[Exploring the Arcane](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Exploring-The-Arcane)**
+- [Settling In](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Settling-In)
+
+- [The Nether](https://github.com/asanetargoss/HardcoreAlchemy/wiki/The-Nether)
+
+- [Exploring the Arcane](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Exploring-The-Arcane)
