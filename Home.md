@@ -62,7 +62,7 @@ Mod list:
 * [Inventory Tweaks](https://minecraft.curseforge.com/projects/inventory-tweaks) by Kobata
 * [Iron Backpacks](https://minecraft.curseforge.com/projects/iron-backpacks) by gr8pefish
 * [Item Scroller](https://minecraft.curseforge.com/projects/item-scroller) by masa
-* [Just Enough Harvestcraft (JEHC)](https://minecraft.curseforge.com/projects/just-enough-harvestcraft) by mrAppleXZ
+* [Just Enough HarvestCraft (JEHC)](https://minecraft.curseforge.com/projects/just-enough-harvestcraft) by mrAppleXZ
 * [Just Enough Items (JEI)](https://minecraft.curseforge.com/projects/just-enough-items-jei) by mezz
 * [Jon's Useless Mod](https://minecraft.curseforge.com/projects/jons-useless-mod) by Jon
 * [Just Enough Resources](https://minecraft.curseforge.com/projects/just-enough-resources-jer) by Way2muchnoise
@@ -81,7 +81,7 @@ Mod list:
 * [Not Enough Potions](https://minecraft.curseforge.com/projects/not-enough-potions) by Tmtravlr
 * [Not Enough Wands](https://minecraft.curseforge.com/projects/not-enough-wands) by romelo333
 * Nutrition ([custom build used](https://github.com/asanetargoss/Nutrition/releases)) ([original](https://github.com/WesCook/Nutrition) by WesCook)
-* [Pam's Harvestcraft](https://minecraft.curseforge.com/projects/pams-harvestcraft) by MatrexsVigil and Rhodox
+* [Pam's HarvestCraft](https://minecraft.curseforge.com/projects/pams-harvestcraft) by MatrexsVigil and Rhodox
 * [Potion Core](https://minecraft.curseforge.com/projects/potion-core) by Tmtravlr
 * [ProjectE](https://minecraft.curseforge.com/projects/projecte) by sinkillerj
 * [Quark](https://minecraft.curseforge.com/projects/quark) by Vazkii
