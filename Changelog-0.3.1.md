@@ -1,6 +1,6 @@
 Note: If you are upgrading from version 0.3.0, you can simply replace the Hardcore Alchemy mod jar with the latest 0.3 jar available [here](https://github.com/asanetargoss/HardcoreAlchemy/releases), as that is the only thing which has changed.
 
-## Hardcore Alchemy Modpack-
+## Hardcore Alchemy Modpack
 * Movement mode while incorporeal form from dissolution has been changed to make it easier for players to move over lava
 * Ex Nihilo hammers no longer bypass Iberia's hard stone challenge (Iberia has been updated to an unofficial version containing the needed fix)
 * First step of Ex Nihilo ore hammering now requires crafting with the ore, so harvesting ore with a pickaxe is now required
