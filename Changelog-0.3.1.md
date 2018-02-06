@@ -1,4 +1,6 @@
-## Hardcore Alchemy Modpack
+Note: If you are upgrading from version 0.3.0, you can simply replace the Hardcore Alchemy mod jar with the latest 0.3 jar available [here](https://github.com/asanetargoss/HardcoreAlchemy/releases), as that is the only thing which has changed.
+
+## Hardcore Alchemy Modpack-
 * Movement mode while incorporeal form from dissolution has been changed to make it easier for players to move over lava
 * Ex Nihilo hammers no longer bypass Iberia's hard stone challenge (Iberia has been updated to an unofficial version containing the needed fix)
 * First step of Ex Nihilo ore hammering now requires crafting with the ore, so harvesting ore with a pickaxe is now required
@@ -13,7 +15,7 @@
 * Fixed player morph sounds not working when switching dimensions (new custom Metamorph build)
 * Added recipe for filling a bucket with life essence using demon will obtained by a player
 
-## Hardcore Alchemy Mod
+## Hardcore Alchemy Mod (0.3.0)
 * Added a guide for the modpack, craftable with two pieces of dirt.
 * Added dietary restriction values for Unique Crops, Ad Inferos, and Village Box
 * Made some permanent morphs not have the need for thirst
@@ -22,3 +24,7 @@
 * Fixed hunger and Tough As Nails thirst decreasing while incorporeal
 * Made hard the default difficulty level for new worlds
 * Added the ability to interact with a crop without harvesting it by holding a stick in your hand (fixes issue with HarvestCraft's right click to harvest and Unique Crops)
+
+## Hardcore Alchemy Mod (0.3.1)
+* Added ability to increase max humanity by acquiring the morphs of a variety of different mobs
+* Fixed morph nutrition and dietary restrictions not working for most morphs. (Cows are vegan again!)

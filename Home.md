@@ -14,7 +14,7 @@ Technical Notes:
 
 **SHA-256:**
 
-**Version 0.3.0** f4f27b943802c461d114f283fc0a44d975265a00dde5fcde9900ef18c74162c0
+**Version 0.3.1** fb3d79496a80489d35b5a5ab351aee242c0afbbacc7d3ec69c1850fe7bdf3a70
 
 **Version 0.2.1** 952bd43d5c409430d62249f11703fcd4d3030ef153a79cc1949c2712a13a0f5b
 
