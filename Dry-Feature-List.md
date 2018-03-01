@@ -22,6 +22,6 @@ Beds now require a silk touch axe to harvest, otherwise they drop nothing.
 
 Food slowly disappears from inventories.
 
-A guide to the Hardcore Alchemy modpack can be crafted with two pieces of dirt.
+A guide to the Hardcore Alchemy modpack can be crafted with two pieces of dirt if Guide API is installed.
 
 Hard is the default difficulty level for new worlds.
