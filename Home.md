@@ -1,18 +1,22 @@
-This wiki contains the contents of the in-game guidebook for the latest modpack release, as well as additional modpack information.
+This wiki contains the contents of the in-game guidebook for the latest modpack release (craftable with two pieces of dirt), as well as additional modpack information.
 
 I recommend reading the "About the Pack" section to get a feel about what this pack is about.
 
-Technical Notes:
-* The modpack is an exported [MultiMC](https://multimc.org/) instance.
-* The default memory allocation is 2.3GB. It can go lower, but I'm not sure how much. High render distances may require additional RAM.
-* The animated textures in this pack do affect framerate. I recommend disabling mipmapping or increasing FPS to 50% above screen refresh rate.
-* Development is focused on singleplayer for now.
+## Get the Pack
+The latest version of the Hardcore Alchemy modpack is 0.3.1
 
-**Important:** In accordance with the GPL, FoamFix is made available as a separate download in the same folder as the modpack downloads. You will need to download FoamFix and put it in the /mods folder of your modpack instance in order for the modpack to function properly at the given memory setting.
+**How to get the pack/upgrade: short version**
+* [Get FoamFix and the latest modpack zip here](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack) (it's a MultiMC instance). SHA-256 hashes are lower down.
 
-[Hardcore Alchemy Pack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
+**How to get the pack/upgrade: detailed guide and troubleshooting**
 
-**SHA-256:**
+* [Detailed guide here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Modpack-installation-guide)
+
+## Downloads and Hashes
+
+[Hardcore Alchemy Modpack/Foamfix Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
+
+**SHA-256 Hashes:**
 
 **Version 0.3.1** fb3d79496a80489d35b5a5ab351aee242c0afbbacc7d3ec69c1850fe7bdf3a70
 
@@ -20,7 +24,8 @@ Technical Notes:
 
 **foamfix-0.7.3-anarchy** 14562e51189a10e24883c40ac2eb2adaaa40159118b6c9c110565f2d6c611a38
 
-Mod list:
+## Mod List
+
 * [Ad Inferos](https://minecraft.curseforge.com/projects/ad-inferos) by superdextor
 * [Alchemic Ash](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2631666-alchemic-ash-2-4-alchemy-automation-flight-magic) by Levi_Kornelsen
 * [Animus](https://minecraft.curseforge.com/projects/animus) by TeamDman
