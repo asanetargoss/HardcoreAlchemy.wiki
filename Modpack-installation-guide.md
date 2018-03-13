@@ -10,7 +10,7 @@ MultiMC, unlike the Twitch launcher, runs on Windows, Mac, and Linux. Also, unli
 1. **Download [the latest version of the modpack zip folder](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)**
 2. **Get Foamfix [from the same folder](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)** you downloaded the modpack, download the latest version of FoamFix (this is to comply with FoamFix's GPL license)
 2. **Import the modpack** zip file into MultiMC. This is done by clicking "Add Instance" in the upper left corner of the MultiMC window and selecting the import option. A new instance icon will appear labeled with "Hardcore Alchemy" plus the version number
-2. **Now we're going to add FoamFix to the instance** Right-click the new instance icon and click "Instance Folder" to get access to the instance folder
+2. **Now we're going to add FoamFix to the instance.** Right-click the new instance icon and click "Instance Folder" to get access to the instance folder
 2. From the instance folder, open the minecraft/ folder
 3. From the minecraft/ folder, copy FoamFix into the mods/ folder
 4. **If you are upgrading**, copy your saves/ folder from the minecraft/ folder of your old instance (you will probably also want to copy over options.txt to keep your keybindings, and the screenshots/ and backups/ folders according to your personal preference.)
