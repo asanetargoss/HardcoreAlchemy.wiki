@@ -6,6 +6,8 @@
 
 - [About the Pack](https://github.com/asanetargoss/HardcoreAlchemy/wiki/About-The-Pack)
 
+- [Modpack Installation Guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Modpack-installation-guide)
+
 - [Dry Feature List](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Dry-Feature-List)
 
 - [Known Issues](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Known-Issues)
