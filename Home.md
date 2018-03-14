@@ -1,6 +1,4 @@
-This wiki contains the contents of the in-game guidebook for the latest modpack release (craftable with two pieces of dirt), as well as additional modpack information.
-
-I recommend reading the "About the Pack" section to get a feel about what this pack is about.
+The Hardcore Alchemy modpack is a hardcore/magic modpack with a focus on custom cross-mod compatibility. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
 
 ## Get the Pack
 The latest version of the Hardcore Alchemy modpack is 0.3.1
