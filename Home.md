@@ -1,7 +1,7 @@
 The Hardcore Alchemy modpack is a hardcore/magic modpack with a focus on custom cross-mod compatibility. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
 
 ## Get the Pack
-The latest version of the Hardcore Alchemy modpack is 0.3.1
+The latest version of the Hardcore Alchemy modpack is [0.3.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.1)
 
 **How to get the pack/upgrade: short version**
 * [Get FoamFix and the latest modpack zip here](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack) (it's a MultiMC instance). SHA-256 hashes are lower down.
