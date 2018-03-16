@@ -15,7 +15,7 @@ Note: If you are upgrading from version 0.3.x, you can simply replace the Hardco
 * Fixed player morph sounds not working when switching dimensions (new custom Metamorph build)
 * Added recipe for filling a bucket with life essence using demon will obtained by a player
 
-## Hardcore Alchemy Modpack (0.3.2)
+## Hardcore Alchemy Modpack (0.3.3)
 * Enabled the armor toughness overlay from Potion Core
 
 ## Hardcore Alchemy Mod (0.3.0)
@@ -32,7 +32,7 @@ Note: If you are upgrading from version 0.3.x, you can simply replace the Hardco
 * Added ability to increase max humanity by acquiring the morphs of a variety of different mobs
 * Fixed morph nutrition and dietary restrictions not working for most morphs. (Cows are vegan again!)
 
-## Hardcore Alchemy Mod (0.3.2)
+## Hardcore Alchemy Mod (0.3.3)
 * Fixed melon/pumpkin stems not decaying in winter from Tough As Nails
 * Fixed *interesting* graphics issues when turning into a squid morph with the Tough As Nails thirst bar enabled
 * Fixed Tough As Nails thirst bar disappearing when the Ars Magica mana bar was visible
