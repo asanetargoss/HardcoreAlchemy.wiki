@@ -34,7 +34,7 @@ Note: If you are upgrading from version 0.3.x, you can simply replace the Hardco
 
 ## Hardcore Alchemy Mod (0.3.3)
 * Fixed melon/pumpkin stems not decaying in winter from Tough As Nails
-* Fixed *interesting* graphics issues when turning into a squid morph with the Tough As Nails thirst bar enabled
+* Fixed *interesting* graphics issues when turning into a squid morph with the Tough As Nails thirst bar enabled (Note: this only affects a more recent Metamorph build with some behind-the scenes refactoring, which is not included in version 0.3.3 of the Hardcore Alchemy modpack)
 * Fixed Tough As Nails thirst bar disappearing when the Ars Magica mana bar was visible
 * Made Hardcore Alchemy expect Tough As Nails version 1.1.1.19. This is my way of reminding my future self to remove the Tough As Nails fixes from Hardcore Alchemy, once they are no longer needed.
 * Prevented hunger bar from theoretically not going down for a very long time after respawning with Dissolution installed
