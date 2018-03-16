@@ -1,1 +1,1 @@
-[0.3.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.1)
+[0.3.x](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.x)

@@ -1,6 +1,6 @@
-Note: If you are upgrading from version 0.3.0, you can simply replace the Hardcore Alchemy mod jar with the latest 0.3 jar available [here](https://github.com/asanetargoss/HardcoreAlchemy/releases), as that is the only thing which has changed.
+Note: If you are upgrading from version 0.3.x, you can simply replace the Hardcore Alchemy mod jar with the latest 0.3 jar available [here](https://github.com/asanetargoss/HardcoreAlchemy/releases), as the modpack is mostly unchanged.
 
-## Hardcore Alchemy Modpack
+## Hardcore Alchemy Modpack (0.3.0)
 * Movement mode while incorporeal form from dissolution has been changed to make it easier for players to move over lava
 * Ex Nihilo hammers no longer bypass Iberia's hard stone challenge (Iberia has been updated to an unofficial version containing the needed fix)
 * First step of Ex Nihilo ore hammering now requires crafting with the ore, so harvesting ore with a pickaxe is now required
@@ -15,6 +15,9 @@ Note: If you are upgrading from version 0.3.0, you can simply replace the Hardco
 * Fixed player morph sounds not working when switching dimensions (new custom Metamorph build)
 * Added recipe for filling a bucket with life essence using demon will obtained by a player
 
+## Hardcore Alchemy Modpack (0.3.2)
+* Enabled the armor toughness overlay from Potion Core
+
 ## Hardcore Alchemy Mod (0.3.0)
 * Added a guide for the modpack, craftable with two pieces of dirt.
 * Added dietary restriction values for Unique Crops, Ad Inferos, and Village Box
@@ -28,3 +31,13 @@ Note: If you are upgrading from version 0.3.0, you can simply replace the Hardco
 ## Hardcore Alchemy Mod (0.3.1)
 * Added ability to increase max humanity by acquiring the morphs of a variety of different mobs
 * Fixed morph nutrition and dietary restrictions not working for most morphs. (Cows are vegan again!)
+
+## Hardcore Alchemy Mod (0.3.2)
+* Fixed melon/pumpkin stems not decaying in winter from Tough As Nails
+* Fixed *interesting* graphics issues when turning into a squid morph with the Tough As Nails thirst bar enabled
+* Fixed Tough As Nails thirst bar disappearing when the Ars Magica mana bar was visible
+* Made Hardcore Alchemy expect Tough As Nails version 1.1.1.19. This is my way of reminding my future self to remove the Tough As Nails fixes from Hardcore Alchemy, once they are no longer needed.
+* Prevented hunger bar from theoretically not going down for a very long time after respawning with Dissolution installed
+* Fixed the humanity bar disappearing when the armor toughness overlay from Potion Core was enabled
+* Fixed being able to get certain morphs in a single kill that were meant to be unobtainable, like Villagers or Druids
+* Fixed the modpack guide section on Astral Sorcery mentioning the wrong crafting table
