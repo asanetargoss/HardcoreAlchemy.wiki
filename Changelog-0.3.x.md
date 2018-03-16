@@ -1,4 +1,4 @@
-Note: If you are upgrading from version 0.3.x, you can simply replace the Hardcore Alchemy mod jar with the latest 0.3 jar available [here](https://github.com/asanetargoss/HardcoreAlchemy/releases), as the modpack is mostly unchanged.
+Note: If you are upgrading from version 0.3.x, you can simply replace the Hardcore Alchemy mod jar with the latest 0.3 jar available [here](https://github.com/asanetargoss/HardcoreAlchemy/releases), as the rest of the modpack is mostly unchanged.
 
 ## Hardcore Alchemy Modpack (0.3.0)
 * Movement mode while incorporeal form from dissolution has been changed to make it easier for players to move over lava
