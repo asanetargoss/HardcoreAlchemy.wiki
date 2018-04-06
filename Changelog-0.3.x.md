@@ -34,6 +34,9 @@ Note: If you are upgrading from version 0.3.x, you can simply replace the Hardco
 * Added ability to increase max humanity by acquiring the morphs of a variety of different mobs
 * Fixed morph nutrition and dietary restrictions not working for most morphs. (Cows are vegan again!)
 
+## Hardcore Alchemy Mod (0.3.2)
+* Fixed mod crash when certain mods are not present. Modpack was unaffected.
+
 ## Hardcore Alchemy Mod (0.3.3)
 * Fixed melon/pumpkin stems not decaying in winter from Tough As Nails
 * Fixed *interesting* graphics issues when turning into a squid morph with the Tough As Nails thirst bar enabled (Note: this only affects a more recent Metamorph build with some behind-the scenes refactoring, which is not included in version 0.3.3 of the Hardcore Alchemy modpack)
