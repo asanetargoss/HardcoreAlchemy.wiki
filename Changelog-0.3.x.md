@@ -15,6 +15,8 @@ Note: If you are upgrading from version 0.3.x, you can simply replace the Hardco
 * Fixed player morph sounds not working when switching dimensions (new custom Metamorph build)
 * Added recipe for filling a bucket with life essence using demon will obtained by a player
 
+**No changes for modpack versions 0.3.1 and 0.3.2 aside from the Hardcore Alchemy mod.**
+
 ## Hardcore Alchemy Modpack (0.3.3)
 * Enabled the armor toughness overlay from Potion Core
 
