@@ -50,6 +50,6 @@ Note: If you are upgrading from version 0.3.x, you can simply replace the Hardco
 ## Hardcore Alchemy Mod (0.3.4)
 * Fixed Obsidian Sheepmen from Ad Inferos spawning zombies
 * The player is now prevented from morphing when it would cause suffocation damage
-* Fixed the morph blacklist. Here's a general rule: if a mob doesn't have a level, you can't get its morph. This applies mainly to human-like creatures, bosses, and stuff that shouldn't be alive but technically is alive
+* Fixed the morph blacklist, for real this time. Here's a general rule: if a mob doesn't have a level, you can't get its morph. This applies mainly to human-like creatures, bosses, and stuff that shouldn't be alive but technically is alive
 * As a side effect of the mob level blacklist fix, future Minecraft Comes Alive villages should no longer be abandoned/wiped from existence. Yep.
 * Fixed thirst decreasing in permanent morphs which had no thirst bar
