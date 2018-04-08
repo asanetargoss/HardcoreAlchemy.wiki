@@ -20,6 +20,11 @@ Note: If you are upgrading from version 0.3.x, you can simply replace the Hardco
 ## Hardcore Alchemy Modpack (0.3.3)
 * Enabled the armor toughness overlay from Potion Core
 
+## Hardcore Alchemy Modpack (0.3.4)
+* Disable Haunted Cow from Deadly Monsters. One surprise mob is enough, thank you very much!
+* Relegate Guardians to deep oceans. Hopefully this will reduce Guardian sniping.
+* Made mobs from Blood Moons die more quickly.
+
 ## Hardcore Alchemy Mod (0.3.0)
 * Added a guide for the modpack, craftable with two pieces of dirt.
 * Added dietary restriction values for Unique Crops, Ad Inferos, and Village Box
