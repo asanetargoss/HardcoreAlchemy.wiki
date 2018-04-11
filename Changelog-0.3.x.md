@@ -51,7 +51,7 @@
 * Fixed the modpack guide section on Astral Sorcery mentioning the wrong crafting table
 
 ## Hardcore Alchemy Mod (0.3.4)
-* Fixed Obsidian Sheepmen from Ad Inferos spawning zombies
+* ~Fixed Obsidian Sheepmen from Ad Inferos spawning zombies~ **Update 2018-04-11:** It has come to my attention that the Obsidian Sheepman fix is not functional; expect a hotfix
 * The player is now prevented from morphing when it would cause suffocation damage
 * Fixed the morph blacklist, for real this time. Here's a general rule: if a mob doesn't have a level, you can't get its morph. This applies mainly to human-like creatures, bosses, and stuff that shouldn't be alive but technically is alive
 * As a side effect of the mob level blacklist fix, future Minecraft Comes Alive villages should no longer be abandoned/wiped from existence. Yep.
