@@ -19,7 +19,7 @@ MultiMC, unlike the Twitch launcher, runs on Windows, Mac, and Linux. Also, unli
 ## Having issues?
 
 ### Only 4 GB RAM/Weaker computer
-Please note, that while it is perfectly fine to run this modpack on a 4GB RAM system, performance will vary greatly depending on your GPU/CPU
+Please note, that while it is perfectly fine to run this modpack on a 4GB RAM system (tested on Windows 7), performance will vary greatly depending on your GPU/CPU
 * First of all, make sure you've installed the FoamFix mod! FoamFix is needed to run the mod correctly at the given memory setting. It's available in [the same folder as the modpack downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 * If you have only 4GB RAM and the pack freezes at the loading screen, you can safely decrease the memory allocation to 1.8, possibly lower. To do this, right click on the instance, click "Edit Instance," click "Settings," and reduce the maximum memory allocation.
 * If you did everything above, but the game is laggy, try decreasing your render distance to 5.
