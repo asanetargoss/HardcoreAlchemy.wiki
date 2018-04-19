@@ -1,5 +1,7 @@
 The Hardcore Alchemy modpack is a hardcore/magic modpack with a focus on custom cross-mod compatibility. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
 
+The Hardcore Alchemy Modpack has a [forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-4) now, if you want to chat or get ocassional updates.
+
 ## Get the Pack
 The latest version of the Hardcore Alchemy modpack is 0.3.4. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.x)). The latest modpack update, 0.3.4, contains numerous bug fixes and config changes which will reduce the risk of unfair deaths. It's also recommended to get the 0.3.5 version of the Hardcore Alchemy mod [available here](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/0.3.5).
 
