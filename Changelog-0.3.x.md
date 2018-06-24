@@ -23,6 +23,11 @@
 * Relegate Guardians to deep oceans. Hopefully this will reduce Guardian sniping.
 * Made mobs from Blood Moons die more quickly.
 
+**No changes for modpack version 0.3.5 aside from the Hardcore Alchemy mod.**
+
+## Hardcore Alchemy Modpack (0.3.6)
+* Fixed main cause of long Nether death runs
+
 ## Hardcore Alchemy Mod (0.3.0)
 * Added a guide for the modpack, craftable with two pieces of dirt.
 * Added dietary restriction values for Unique Crops, Ad Inferos, and Village Box
@@ -59,3 +64,6 @@
 
 ## Hardcore Alchemy Mod (0.3.5)
 * Actually fixed Obsidian Sheepmen from Ad Inferos spawning zombies
+
+## Hardcore Alchemy Mod (0.3.6)
+* Fixed Climbers from Dissolution attacking morphed players
