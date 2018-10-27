@@ -28,6 +28,10 @@
 ## Hardcore Alchemy Modpack (0.3.6)
 * Fixed main cause of long Nether death runs
 
+## Hardcore Alchemy Modpack (0.3.7)
+* Fixed pack not loading in 0.3.6
+* Updated Forge to 12.18.3.2511
+
 ## Hardcore Alchemy Mod (0.3.0)
 * Added a guide for the modpack, craftable with two pieces of dirt.
 * Added dietary restriction values for Unique Crops, Ad Inferos, and Village Box
@@ -67,3 +71,6 @@
 
 ## Hardcore Alchemy Mod (0.3.6)
 * Fixed Climbers from Dissolution attacking morphed players
+
+## Hardcore Alchemy Mode (0.3.7)
+* Added in-game guide to Alchemic Ash, crafted with two pieces of sand
