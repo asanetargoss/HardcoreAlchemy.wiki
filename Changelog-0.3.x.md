@@ -72,5 +72,5 @@
 ## Hardcore Alchemy Mod (0.3.6)
 * Fixed Climbers from Dissolution attacking morphed players
 
-## Hardcore Alchemy Mode (0.3.7)
+## Hardcore Alchemy Mod (0.3.7)
 * Added in-game guide to Alchemic Ash, crafted with two pieces of sand
