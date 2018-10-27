@@ -3,7 +3,7 @@ The Hardcore Alchemy modpack is a hardcore/magic modpack with a focus on custom 
 The Hardcore Alchemy Modpack has a [forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-4) now, if you want to chat or get ocassional updates.
 
 ## Get the Pack
-The latest version of the Hardcore Alchemy modpack is 0.3.6. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.x)). Advanced users with limited bandwidth connections can fully upgrade the modpack from either 0.3.4 or 0.3.5 using the files [available here](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/0.3.6).
+The latest version of the Hardcore Alchemy modpack is 0.3.7. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.x)). Advanced users with limited bandwidth connections can fix their 0.3.6 instance by installing the latest version of Forge, and should be able to download and use version 0.3.7 of the Hardcore Alchemy mod without issues.
 
 **How to get the pack/upgrade: short version**
 * [Get FoamFix and the latest modpack zip here](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack) (it's a MultiMC instance). SHA-256 hashes are lower down.
@@ -18,9 +18,7 @@ The latest version of the Hardcore Alchemy modpack is 0.3.6. ([Changelog here](h
 
 **SHA-256 Hashes:**
 
-**Version 0.3.6** 771e5d094e230abfbba5dcddee379a971ad58be93e9526ff697b26e72bd3f964
-
-**Version 0.3.4** adc3d2516787b9a31fc0242643b2e1c479207fbe62194191d6be082fe9d221ed
+**Version 0.3.7** 5efa6738cd47c4885df1d4aa79499a92616e546feeeeb640a2a21849cb19a66b
 
 **Version 0.2.1** 952bd43d5c409430d62249f11703fcd4d3030ef153a79cc1949c2712a13a0f5b
 
