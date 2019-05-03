@@ -3,7 +3,7 @@ The Hardcore Alchemy modpack is a hardcore/magic modpack with a focus on custom 
 The Hardcore Alchemy Modpack has a [forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-4) now, if you want to chat or get ocassional updates.
 
 ## Get the Pack
-The latest version of the Hardcore Alchemy modpack is 0.3.7. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.x)). Advanced users with limited bandwidth connections can fix their 0.3.6 instance by installing the latest version of Forge, and should be able to download and use version 0.3.7 of the Hardcore Alchemy mod without issues.
+The latest version of the Hardcore Alchemy modpack is 0.3.8. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.8)). This is a large release including the first glimpse of the new Instinct system, changes to magic usage in permanent morphs, underwater fishing, and more!
 
 **How to get the pack/upgrade: short version**
 * [Get FoamFix and the latest modpack zip here](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack) (it's a MultiMC instance). SHA-256 hashes are lower down.
@@ -18,6 +18,8 @@ The latest version of the Hardcore Alchemy modpack is 0.3.7. ([Changelog here](h
 
 **SHA-256 Hashes:**
 
+**Version 0.3.8** TODO: Add 0.3.8 checksum
+
 **Version 0.3.7** 5efa6738cd47c4885df1d4aa79499a92616e546feeeeb640a2a21849cb19a66b
 
 **Version 0.2.1** 952bd43d5c409430d62249f11703fcd4d3030ef153a79cc1949c2712a13a0f5b
@@ -28,7 +30,7 @@ The latest version of the Hardcore Alchemy modpack is 0.3.7. ([Changelog here](h
 
 * [Ad Inferos](https://minecraft.curseforge.com/projects/ad-inferos) by superdextor
 * [Alchemic Ash](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2631666-alchemic-ash-2-4-alchemy-automation-flight-magic) by Levi_Kornelsen
-* [Animus](https://minecraft.curseforge.com/projects/animus) by TeamDman
+* Animus ([custom build used](https://github.com/asanetargoss/Animus/releases)) ([original](https://minecraft.curseforge.com/projects/animus) by TeamDman)
 * [AppleCore](https://minecraft.curseforge.com/projects/applecore) by squeek502
 * [AppleSkin](https://minecraft.curseforge.com/projects/appleskin) by squeek502
 * [Aroma1997Core](https://minecraft.curseforge.com/projects/aroma1997core) by Aroma1997
@@ -36,11 +38,14 @@ The latest version of the Hardcore Alchemy modpack is 0.3.7. ([Changelog here](h
 * [Ars Magica 2](https://minecraft.curseforge.com/projects/ars-magica-2) by Mithion and Growlith1223
 * [Astral Sorcery](https://minecraft.curseforge.com/projects/astral-sorcery) by HellFirePvP
 * [AutoRegLib](https://minecraft.curseforge.com/projects/autoreglib) by Vazkii
+* [Baubles](https://minecraft.curseforge.com/projects/baubles) by Azanor
+* [Bed Patch](https://minecraft.curseforge.com/projects/bed-patch) by Mordenkainen3141
 * [Better Builder's Wands](https://minecraft.curseforge.com/projects/better-builders-wands) by Portablejim
 * [Better Than Mending](https://minecraft.curseforge.com/projects/better-than-mending) by legobmw99
 * [Blood Magic](https://minecraft.curseforge.com/projects/blood-magic) by WayOfTime
 * [Bloodmoon](https://minecraft.curseforge.com/projects/bloodmoon) by Lumien
 * [Bonemealable babies](https://minecraft.curseforge.com/projects/bonemealable-babies) by Xbony2
+* [Born in a Barn](https://minecraft.curseforge.com/projects/born-in-a-barn) by Spieger
 * [Chameleon Creepers](https://minecraft.curseforge.com/projects/chameleon-creepers) by Vel0cityX
 * [ColorUtility](https://minecraft.curseforge.com/projects/colorutility) by Axer
 * [CompatLayer](https://minecraft.curseforge.com/projects/compatlayer) by McJty
@@ -77,7 +82,8 @@ The latest version of the Hardcore Alchemy modpack is 0.3.7. ([Changelog here](h
 * [Mantle](https://minecraft.curseforge.com/projects/mantle) by Slime Knights
 * [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
 * [Meme In A Bottle](https://minecraft.curseforge.com/projects/meme-in-a-bottle) by Mrbysco
-* Metamorph ([custom build used](https://github.com/asanetargoss/metamorph/releases)) ([original](https://minecraft.curseforge.com/projects/metamorph) by mchorse aka horsewithnoname)
+* Metamorph ([custom build used](https://github.com/asanetargoss/metamorph/releases) ([original](https://minecraft.curseforge.com/projects/metamorph) by mchorse)
+* [mclib](https://github.com/mchorse/mclib) by mchorse
 * [ModTweaker](https://minecraft.curseforge.com/projects/modtweaker) by jaredlll08
 * [MTLib](https://minecraft.curseforge.com/projects/mtlib) by jaredlll08
 * [Mystical Agriculture](https://minecraft.curseforge.com/projects/mystical-agriculture) by BlakeBr0
@@ -93,6 +99,7 @@ The latest version of the Hardcore Alchemy modpack is 0.3.7. ([Changelog here](h
 * [RadixCore](https://minecraft.curseforge.com/projects/radixcore) by WildBamaBoy
 * [Rainbow Oak Trees](https://minecraft.curseforge.com/projects/rainbow-oak-trees) by csb987 and Benimatic
 * [Sophisticated Wolves](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1288717-sophisticated-wolves) by NightKosh
+* [Thaumcraft](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1292130-thaumcraft-6-1-beta26-no-longer-being-developed) by Azanor
 * [The Spice of Life](https://minecraft.curseforge.com/projects/the-spice-of-life) by squeek502
 * [Stalker Creepers](https://minecraft.curseforge.com/projects/stalker-creepers) by AtomicStryker
 * [SwingThroughGrass](https://minecraft.curseforge.com/projects/swingthroughgrass) by exidex
@@ -106,4 +113,5 @@ The latest version of the Hardcore Alchemy modpack is 0.3.7. ([Changelog here](h
 * [VoidCraft](https://minecraft.curseforge.com/projects/voidcraft) by Tamaized
 * [Waila Harvestability](https://minecraft.curseforge.com/projects/waila-harvestability) by squeek502
 * [Wawla - What Are We Looking At](https://minecraft.curseforge.com/projects/wawla-what-are-we-looking-at) by Darkhax and ProfMobius
+* [Webshooter](https://minecraft.curseforge.com/projects/webshooter) by josephcsible
 * [WTP - What's This Pack](https://minecraft.curseforge.com/projects/wtp-whats-this-pack) by Robosphinx
