@@ -1,7 +1,7 @@
-Hardcore Alchemy is a survival, magic, and hardcore-lite modpack where you will keep your world on death but your spawn and most magical knowledge will be reset. Metamorph and various skyblock-style mods feature early on in the pack. In addition, there are difficulty-enhancing mods, and magic/quality-of-life mods you may be more familiar with. Each mod has been selected with care, and the capstone mod continues to grow, as I strive to better provide interesting cross-mod interactions and an interesting survival experience.
+Hardcore Alchemy is an open-ended magic modpack with a hardcore-lite death system where you will keep your world on death but your spawn and most magical knowledge will be reset. Early on, you may find you will die easily, but don't worry: this guide will cover most of the basics you need for early-game survival. For the details, and learning how to thrive in this world, consult JEI and the guide books from other mods. Early on, you will encounter Metamorph, a shapeshifting ability mod, alongside difficulty-enhancing tweaks you may not expect, and skyblock-style mods which offer alternate ways of obtaining some resources. Later on, you will be able to delve into magic mods you may be more familiar with.
 
-The list of all the features of the capstone mod (the "Dry Feature List") is now being restricted to the wiki, since it is getting rather long, and does spoil a few things. However, most of what you need to know should be available in this guide, JEI, and the in-game guidebooks from other mods.
+Hardcore Alchemy's "early-game" is pretty fleshed out at this point, with some missing pieces here and there. The mod list is more or less set in stone, although significant game changes will continue to be added via the capstone mod. As usual, the pack continues to experiment with bold and risky mechanics, as I feel out what I want the long-term vision of the pack to be. Feedback, as always, is welcome.
 
-Good luck!
+Thanks for playing!
 
 -asanetargoss

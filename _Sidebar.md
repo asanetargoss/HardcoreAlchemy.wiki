@@ -14,6 +14,8 @@
 
 - [Exploring the Arcane](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Exploring-The-Arcane)
 
+- [A Calculated Risk](https://github.com/asanetargoss/HardcoreAlchemy/wiki/A-Calculated-Risk)
+
 **Modpack Info**
 
 - [Modpack Installation Guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Modpack-installation-guide)
