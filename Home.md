@@ -18,7 +18,9 @@ The latest version of the Hardcore Alchemy modpack is 0.3.8. ([Changelog here](h
 
 **SHA-256 Hashes:**
 
-**Version 0.3.8** 2e617df8dc8df22973812eb121de3f5c2b6f44c8fe092fbaa6a0652f795bda60
+**Version 0.3.8** One of the following:
+- 9acafb8bca049c530f7a8224637d2e8808b015dad24c3e33cd63010a87c89489
+- 2e617df8dc8df22973812eb121de3f5c2b6f44c8fe092fbaa6a0652f795bda60
 
 **Version 0.3.7** 5efa6738cd47c4885df1d4aa79499a92616e546feeeeb640a2a21849cb19a66b
 
