@@ -32,6 +32,7 @@
 
 ## Hardcore Alchemy Mod Changelog (0.3.8)
 * Rewrote a lot of networking. Hopefully this means less network usage, although there might be a few bugs hidden somewhere.
+* Added a new section in the in-game guidebook (Traveling Alchemist) for morphing. Some sections of the guidebook have been updated as well with new information.
 * Villagers from Village Box no longer respawn when killed
 * Removed the mechanic which caused players to be locked to their human form when using spells from Ars Magica
 * Removed the mechanic which allowed some permanent morphs to always be able to use high magic. Permanent morphs are now all equally bad at using high magic.
