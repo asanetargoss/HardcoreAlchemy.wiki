@@ -82,7 +82,7 @@ The latest version of the Hardcore Alchemy modpack is 0.3.8. ([Changelog here](h
 * [Mantle](https://minecraft.curseforge.com/projects/mantle) by Slime Knights
 * [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
 * [Meme In A Bottle](https://minecraft.curseforge.com/projects/meme-in-a-bottle) by Mrbysco
-* Metamorph ([custom build used](https://github.com/asanetargoss/metamorph/releases) ([original](https://minecraft.curseforge.com/projects/metamorph) by mchorse)
+* Metamorph ([custom build used](https://github.com/asanetargoss/metamorph/releases)) ([original](https://minecraft.curseforge.com/projects/metamorph) by mchorse)
 * [mclib](https://github.com/mchorse/mclib) by mchorse
 * [ModTweaker](https://minecraft.curseforge.com/projects/modtweaker) by jaredlll08
 * [MTLib](https://minecraft.curseforge.com/projects/mtlib) by jaredlll08
