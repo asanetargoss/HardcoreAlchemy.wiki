@@ -55,7 +55,6 @@ The latest version of the Hardcore Alchemy modpack is 0.3.8. ([Changelog here](h
 * [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) by jaredlll08
 * [Deadly Monsters](https://minecraft.curseforge.com/projects/deadly-monsters) by RadexG
 * [Dirt2Path](https://minecraft.curseforge.com/projects/dirt2path) by mallrat208
-* [Dissolution](https://minecraft.curseforge.com/projects/dissolution) by Pyrofab
 * [OpenBlocks Elevator](https://minecraft.curseforge.com/projects/openblocks-elevator) by VsnGamer and OpenMods
 * [Embers](https://minecraft.curseforge.com/projects/embers) by elucent
 * [Lapis Stays in the Enchanting Table](https://minecraft.curseforge.com/projects/lapis-stays-in-the-enchanting-table) by csb987
