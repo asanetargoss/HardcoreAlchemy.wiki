@@ -1,9 +1,14 @@
 The Hardcore Alchemy modpack is a hardcore/magic modpack with a focus on custom cross-mod compatibility. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
 
-The Hardcore Alchemy Modpack has a [forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-4) now, if you want to chat or get ocassional updates.
+### Announcements
+
+- *(2019-05-27)* Hardcore Alchemy mod version 0.3.9 was released, with improvements to aquatic morphs.
+- *(2019-05-04)* Hardcore Alchemy modpack version 0.3.8 was released, with the first glimpse of the instinct system and tons of other changes.
+
+Stay posted for future announcements.
 
 ## Get the Pack
-The latest version of the Hardcore Alchemy modpack is 0.3.8. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.8)). This is a large release including the first glimpse of the new Instinct system, changes to magic usage in permanent morphs, underwater fishing, and more!
+The latest version of the Hardcore Alchemy modpack is 0.3.9. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.9)). To upgrade from 0.3.8, please replace the Hardcore Alchemy capstone mod with the latest version available on the [releases page](https://github.com/asanetargoss/HardcoreAlchemy/releases).
 
 **How to get the pack/upgrade: short version**
 * [Get FoamFix and the latest modpack zip here](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack) (it's a MultiMC instance). SHA-256 hashes are lower down.
