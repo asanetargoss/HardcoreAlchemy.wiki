@@ -1,8 +1,8 @@
-## Hardcore Alchemy Modpack Changelog (0.3.8)
+## Hardcore Alchemy Modpack Changelog (0.3.9)
 
 **No changes for the modpack aside from the Hardcore Alchemy mod.**
 
-## Hardcore Alchemy Mod Changelog (0.3.8)
+## Hardcore Alchemy Mod Changelog (0.3.9)
 
 - Added the Potion of Air Breathing, allowing water-breathing morphs to stay out of water for longer.
 - Fixed a crash when getting stuck as certain hostile morphs
