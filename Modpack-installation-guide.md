@@ -19,13 +19,22 @@ MultiMC, unlike the Twitch launcher, runs on Windows, Mac, and Linux. Also, unli
 ## Having issues?
 
 ### Only 4 GB RAM/Weaker computer
-Please note, that while it is perfectly fine to run this modpack on a 4GB RAM system (tested on Windows 7), performance will vary greatly depending on your GPU/CPU
-* First of all, make sure you've installed the FoamFix mod! FoamFix is needed to run the mod correctly at the given memory setting. It's available in [the same folder as the modpack downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
-* If you have only 4GB RAM and the pack freezes at the loading screen, you can safely decrease the memory allocation to 1.8, possibly lower. To do this, right click on the instance, click "Edit Instance," click "Settings," and reduce the maximum memory allocation.
-* If you did everything above, but the game is laggy, try decreasing your render distance to 5.
+At 4GB RAM, whether or not you can run the pack will depend on your GPU, and how lightweight your operating system is. Some systems will run the pack just fine, but others will not (for example: Windows 8+). For computers with more RAM, your experience will be affected by your framerate, which is affected by your CPU and GPU.
+* First of all, make sure you've installed the FoamFix mod! FoamFix reduces RAM usage and improves performance. It's available in [the same folder as the modpack downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
+* Make sure you are running MultiMC with your dedicated GPU if you have one, as described in the installation instructions. This will also decrease RAM usage (provided the GPU has dedicated memory), increasing the likelihood older systems will be able to run the pack, and will greatly improve performance.
+* If you have only 4GB RAM, have attempted the above, and the pack still freezes at the loading screen, right click on the instance, click "Edit Instance," click "Settings," and reduce the maximum memory allocation to approximately 1.8. Please note that the pack may crash during loading at this low memory setting. If this happens, all is well and you can simply relaunch the pack. Once you are at the menu screen, the pack should be stable.
+* If you are able to load the pack, but the game is laggy, try decreasing your render distance to 5. Other settings to try include changing fancy graphics to fast, and disabling clouds.
+* If you are on a laptop, lowering your FPS down to 40 or 30 may also improve framerate overall, as it will reduce overheating.
 
 ### Good computer but bad framerate
-* If you have a new computer but are having framerate issues (framerate seems lower than the FPS counter), you can address this by disabling mipmapping or increasing FPS to 50% above screen refresh rate.
+If your computer has at least 8GB RAM, a quad core CPU, and a dedicated GPU, it's likely considered a "good computer" by this modpack's standards, and should in principle be able to run the modpack smoothly. But if you run into performance issues, there are still ways to improve framerate:
+* Make sure you've installed the FoamFix mod from [the modpack downloads folder](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack).
+* Make sure you are running MultiMC with your dedicated GPU if you have one, as described in the installation instructions.
+* If you are having framerate issues (framerate seems lower than the FPS counter in F3 mode), you can address this by setting mipmapping to 0. Please note that if you change the mipmap setting, Minecraft will freeze for a minute or two to update the graphics. Your mipmap setting will stay next time you launch the game. Another option: if you have lowered your FPS, increasing it to 90+ may provide a smoother experience.
+
+### General performance advice
+* If you are on a laptop, make sure it is plugged in to the charger and that the cooling vents are unobstructed.
+* Allocating more RAM than the default will not improve performance if you are using the default settings.
 
 ### Multiplayer
 * Development is focused on singleplayer for now, sorry! But feel free to report the bugs to the Hardcore Alchemy issue tracker.
