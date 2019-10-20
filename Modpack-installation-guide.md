@@ -32,9 +32,5 @@ If your computer has at least 8GB RAM, a quad core CPU, and a dedicated GPU, it'
 * Make sure you are running MultiMC with your dedicated GPU if you have one, as described in the installation instructions.
 * If you are having framerate issues (framerate seems lower than the FPS counter in F3 mode), you can address this by setting mipmapping to 0. Please note that if you change the mipmap setting, Minecraft will freeze for a minute or two to update the graphics. Your mipmap setting will stay next time you launch the game. Another option: if you have lowered your FPS, increasing it to 90+ may provide a smoother experience.
 
-### General performance advice
-* If you are on a laptop, make sure it is plugged in to the charger and that the cooling vents are unobstructed.
-* Allocating more RAM than the default will not improve performance if you are using the default settings.
-
 ### Multiplayer
 * Development is focused on singleplayer for now, sorry! But feel free to report the bugs to the Hardcore Alchemy issue tracker.
