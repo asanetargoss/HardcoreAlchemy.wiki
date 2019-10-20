@@ -20,8 +20,8 @@ MultiMC, unlike the Twitch launcher, runs on Windows, Mac, and Linux. Also, unli
 
 ### Only 4 GB RAM/Weaker computer
 At 4GB RAM, whether or not you can run the pack will depend on your GPU, and how lightweight your operating system is. Some systems will run the pack just fine, but others will not (for example: Windows 8+). For computers with more RAM, your experience will be affected by your framerate, which is affected by your CPU and GPU.
-* First of all, make sure you've installed the FoamFix mod! FoamFix reduces RAM usage and improves performance. It's available in [the same folder as the modpack downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
-* Make sure you are running MultiMC with your dedicated GPU if you have one, as described in the installation instructions. This will also decrease RAM usage (provided the GPU has dedicated memory), increasing the likelihood older systems will be able to run the pack, and will greatly improve performance.
+* First of all, make sure you've installed the FoamFix mod from [the modpack downloads folder](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack).
+* Make sure you are running MultiMC with your dedicated GPU if you have one, as described in the installation instructions.
 * If you have only 4GB RAM, have attempted the above, and the pack still freezes at the loading screen, right click on the instance, click "Edit Instance," click "Settings," and reduce the maximum memory allocation to approximately 1.8. Please note that the pack may crash during loading at this low memory setting. If this happens, all is well and you can simply relaunch the pack. Once you are at the menu screen, the pack should be stable.
 * If you are able to load the pack, but the game is laggy, try decreasing your render distance to 5. Other settings to try include changing fancy graphics to fast, and disabling clouds.
 * If you are on a laptop, lowering your FPS down to 40 or 30 may also improve framerate overall, as it will reduce overheating.
