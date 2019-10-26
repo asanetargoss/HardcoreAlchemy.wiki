@@ -27,7 +27,7 @@ At 4GB RAM, whether or not you can run the pack will depend on your GPU, and how
 * If you are on a laptop, lowering your FPS down to 40 or 30 may also improve framerate overall, as it will reduce overheating.
 
 ### Good computer but bad framerate
-If your computer has at least 8GB RAM, a quad core CPU, and a dedicated GPU, it's likely considered a "good computer" by this modpack's standards, and should in principle be able to run the modpack smoothly. But if you run into performance issues, there are still ways to improve framerate:
+If you have a relatively good computer, but still run into performance issues, there are still ways to improve framerate:
 * Make sure you've installed the FoamFix mod from [the modpack downloads folder](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack).
 * Make sure you are running MultiMC with your dedicated GPU if you have one, as described in the installation instructions.
 * If you are having framerate issues (framerate seems lower than the FPS counter in F3 mode), you can address this by setting mipmapping to 0. Please note that if you change the mipmap setting, Minecraft will freeze for a minute or two to update the graphics. Your mipmap setting will stay next time you launch the game. Another option: if you have lowered your FPS, increasing it to 90+ may provide a smoother experience.
