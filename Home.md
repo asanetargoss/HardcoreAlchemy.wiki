@@ -1,38 +1,38 @@
-The Hardcore Alchemy modpack is a hardcore/magic modpack with a focus on custom cross-mod compatibility. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
+The Hardcore Alchemy modpack is a hardcore/magic/survival modpack. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
 
-### Announcements
+The latest version of the Hardcore Alchemy modpack is 0.3.11. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.11)).
 
+Familiar with MultiMC and modpacks? Head over to the [modpack downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack). SHA-256 hashes are lower down on this page.
+
+Not sure where to start? Having issues? Check out the [Getting Started guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
+
+Want the cutting edge? Make sure to visit the [capstone mod downloads](https://github.com/asanetargoss/HardcoreAlchemy/releases) as well.
+
+## Announcements
+
+- *(2019-11-29)* Released Hardcore Alchemy modpack version 0.3.11 with nature homesickness instinct, magic inhibition, and many fixes. Foamfix no longer has to be installed separately!
 - *(2019-05-27)* Released Hardcore Alchemy mod version 0.3.10 to fix potion recipes
 - *(2019-05-27)* Hardcore Alchemy mod version 0.3.9 was released, with improvements to aquatic morphs.
-- *(2019-05-04)* Hardcore Alchemy modpack version 0.3.8 was released, with the first glimpse of the instinct system and tons of other changes.
 
-Stay posted for future announcements. Check out the [Minecraft Forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments) for more announcement details and to chat about the pack.
-
-## Get the Pack
-The latest version of the Hardcore Alchemy modpack is 0.3.10. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.10)). To upgrade from 0.3.8+, please replace the Hardcore Alchemy capstone mod with the latest version available on the [releases page](https://github.com/asanetargoss/HardcoreAlchemy/releases).
-
-**How to get the pack/upgrade: short version**
-* [Get FoamFix and the latest modpack zip here](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack) (it's a MultiMC instance). SHA-256 hashes are lower down.
-
-**How to get the pack/upgrade: detailed guide and troubleshooting**
-
-* [Detailed guide here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Modpack-installation-guide)
+Want to chat and keep up with updates? Check out the [Minecraft Forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments).
 
 ## Downloads and Hashes
 
-[Hardcore Alchemy Modpack/Foamfix Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
+[Hardcore Alchemy Modpack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
-**SHA-256 Hashes:**
+Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Getting Started guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
+
+### SHA-256 Hashes
+
+You can use these to verify your modpack download has not been corrupted or tampered with.
+
+**Version 0.3.11** 9e6a999efde3ebb46414b5f4d73216b65b97aa061f34760717f291833f9c4b9a
 
 **Version 0.3.8** One of the following:
 - 9acafb8bca049c530f7a8224637d2e8808b015dad24c3e33cd63010a87c89489
 - 2e617df8dc8df22973812eb121de3f5c2b6f44c8fe092fbaa6a0652f795bda60
 
 **Version 0.3.7** 5efa6738cd47c4885df1d4aa79499a92616e546feeeeb640a2a21849cb19a66b
-
-**Version 0.2.1** 952bd43d5c409430d62249f11703fcd4d3030ef153a79cc1949c2712a13a0f5b
-
-**foamfix-0.7.3-anarchy** 14562e51189a10e24883c40ac2eb2adaaa40159118b6c9c110565f2d6c611a38
 
 ## Mod List
 
@@ -70,7 +70,7 @@ The latest version of the Hardcore Alchemy modpack is 0.3.10. ([Changelog here](
 * [Extra Alchemy](https://minecraft.curseforge.com/projects/extra-alchemy) by zabi94
 * [Farming for Blockheads](https://minecraft.curseforge.com/projects/farming-for-blockheads) by BlayTheNinth
 * [Fast Leaf Decay](https://minecraft.curseforge.com/projects/fast-leaf-decay) by Olafski
-* [FoamFix](http://asie.pl/) by asiekierka (provided as separate download)
+* [FoamFix](http://asie.pl/) by asiekierka
 * [Shadowfacts' Forgelin](https://minecraft.curseforge.com/projects/shadowfacts-forgelin) by shadowfacsmc
 * [Guide-API](https://minecraft.curseforge.com/projects/guide-api) by TehNut
 * [Hardcore Alchemy](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
@@ -89,7 +89,7 @@ The latest version of the Hardcore Alchemy modpack is 0.3.10. ([Changelog here](
 * [Mantle](https://minecraft.curseforge.com/projects/mantle) by Slime Knights
 * [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
 * [Meme In A Bottle](https://minecraft.curseforge.com/projects/meme-in-a-bottle) by Mrbysco
-* Metamorph ([custom build used](https://github.com/asanetargoss/metamorph/releases)) ([original](https://minecraft.curseforge.com/projects/metamorph) by mchorse)
+* [Changeling](https://github.com/asanetargoss/Changeling/releases) by asanetargoss)
 * [mclib](https://github.com/mchorse/mclib) by mchorse
 * [ModTweaker](https://minecraft.curseforge.com/projects/modtweaker) by jaredlll08
 * [MTLib](https://minecraft.curseforge.com/projects/mtlib) by jaredlll08

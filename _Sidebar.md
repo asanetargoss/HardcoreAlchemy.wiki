@@ -18,6 +18,6 @@
 
 **Modpack Info**
 
-- [Modpack Installation Guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Modpack-installation-guide)
+- [Getting Started](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started)
 
 - [Known Issues](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Known-Issues)
