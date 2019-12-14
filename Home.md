@@ -1,6 +1,6 @@
 The Hardcore Alchemy modpack is a hardcore/magic/survival modpack. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
 
-The latest version of the Hardcore Alchemy modpack is 0.3.11. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.11)).
+The latest version of the Hardcore Alchemy modpack is 0.3.12. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.12)).
 
 Familiar with MultiMC and modpacks? Head over to the [modpack downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack). SHA-256 hashes are lower down on this page.
 
@@ -10,6 +10,7 @@ Want the cutting edge? Make sure to visit the [capstone mod downloads](https://g
 
 ## Announcements
 
+- *(2019-12-14)* Released Hardcore Alchemy modpack version 0.3.12, fixing an early game guidebook issue.
 - *(2019-11-29)* Released Hardcore Alchemy modpack version 0.3.11 with nature homesickness instinct, magic inhibition, and many fixes. Foamfix no longer has to be installed separately!
 - *(2019-05-27)* Released Hardcore Alchemy mod version 0.3.10 to fix potion recipes
 - *(2019-05-27)* Hardcore Alchemy mod version 0.3.9 was released, with improvements to aquatic morphs.
@@ -25,6 +26,8 @@ Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Ge
 ### SHA-256 Hashes
 
 You can use these to verify your modpack download has not been corrupted or tampered with.
+
+**Version 0.3.12** 35c7109b8f2a0e285980732afdace53d39eba77d4879bb9972ae544c85d6a441
 
 **Version 0.3.11** 9e6a999efde3ebb46414b5f4d73216b65b97aa061f34760717f291833f9c4b9a
 
