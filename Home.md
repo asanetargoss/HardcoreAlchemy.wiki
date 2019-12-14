@@ -1,6 +1,6 @@
 The Hardcore Alchemy modpack is a hardcore/magic/survival modpack. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
 
-The latest version of the Hardcore Alchemy modpack is 0.3.12. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.12)).
+The latest version of the Hardcore Alchemy modpack is 0.3.12. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.12)). Users with limited bandwidth can upgrade from 0.3.11 by replacing the [capstone mod](https://github.com/asanetargoss/HardcoreAlchemy/releases).
 
 Familiar with MultiMC and modpacks? Head over to the [modpack downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack). SHA-256 hashes are lower down on this page.
 
