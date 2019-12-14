@@ -55,6 +55,7 @@ You can use these to verify your modpack download has not been corrupted or tamp
 * [Bonemealable babies](https://minecraft.curseforge.com/projects/bonemealable-babies) by Xbony2
 * [Born in a Barn](https://minecraft.curseforge.com/projects/born-in-a-barn) by Spieger
 * [Chameleon Creepers](https://minecraft.curseforge.com/projects/chameleon-creepers) by Vel0cityX
+* [Changeling](https://github.com/asanetargoss/Changeling/releases) by asanetargoss (fork of Metamorph by mchorse)
 * [ColorUtility](https://minecraft.curseforge.com/projects/colorutility) by Axer
 * [CompatLayer](https://minecraft.curseforge.com/projects/compatlayer) by McJty
 * [Cooking for Blockheads](https://minecraft.curseforge.com/projects/cooking-for-blockheads) by BlayTheNinth
@@ -89,7 +90,6 @@ You can use these to verify your modpack download has not been corrupted or tamp
 * [Mantle](https://minecraft.curseforge.com/projects/mantle) by Slime Knights
 * [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
 * [Meme In A Bottle](https://minecraft.curseforge.com/projects/meme-in-a-bottle) by Mrbysco
-* [Changeling](https://github.com/asanetargoss/Changeling/releases) by asanetargoss)
 * [mclib](https://github.com/mchorse/mclib) by mchorse
 * [ModTweaker](https://minecraft.curseforge.com/projects/modtweaker) by jaredlll08
 * [MTLib](https://minecraft.curseforge.com/projects/mtlib) by jaredlll08
