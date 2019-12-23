@@ -10,6 +10,7 @@ Want the cutting edge? Make sure to visit the [capstone mod downloads](https://g
 
 ## Announcements
 
+- *(2019-12-22)* 0.3.12 modpack download should now be easier to find.
 - *(2019-12-14)* Released Hardcore Alchemy modpack version 0.3.12, fixing an early game guidebook issue.
 - *(2019-11-29)* Released Hardcore Alchemy modpack version 0.3.11 with nature homesickness instinct, magic inhibition, and many fixes. Foamfix no longer has to be installed separately!
 - *(2019-05-27)* Released Hardcore Alchemy mod version 0.3.10 to fix potion recipes
