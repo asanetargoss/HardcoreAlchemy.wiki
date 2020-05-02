@@ -1,20 +1,16 @@
 The Hardcore Alchemy modpack is a hardcore/magic/survival modpack. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
 
-The latest version of the Hardcore Alchemy modpack is 0.3.12. ([Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.12)). Users with limited bandwidth can upgrade from 0.3.11 by replacing the [capstone mod](https://github.com/asanetargoss/HardcoreAlchemy/releases).
+Not sure where to start? Check out the [Getting Started guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
 
-Familiar with MultiMC and modpacks? Head over to the [modpack downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack). SHA-256 hashes are lower down on this page.
-
-Not sure where to start? Having issues? Check out the [Getting Started guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
-
-Want the cutting edge? Make sure to visit the [capstone mod downloads](https://github.com/asanetargoss/HardcoreAlchemy/releases) as well.
+Familiar with MultiMC? [Get the latest the modpack instance here](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack).
 
 ## Announcements
 
 - *(2019-12-22)* 0.3.12 modpack download should now be easier to find.
-- *(2019-12-14)* Released Hardcore Alchemy modpack version 0.3.12, fixing an early game guidebook issue.
-- *(2019-11-29)* Released Hardcore Alchemy modpack version 0.3.11 with nature homesickness instinct, magic inhibition, and many fixes. Foamfix no longer has to be installed separately!
-- *(2019-05-27)* Released Hardcore Alchemy mod version 0.3.10 to fix potion recipes
-- *(2019-05-27)* Hardcore Alchemy mod version 0.3.9 was released, with improvements to aquatic morphs.
+- *(2019-12-14)* Released [Hardcore Alchemy modpack version 0.3.12](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.12), fixing an early game guidebook issue.
+- *(2019-11-29)* Released [Hardcore Alchemy modpack version 0.3.11](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.11) with nature homesickness instinct, magic inhibition, and many fixes. Foamfix no longer has to be installed separately!
+- *(2019-05-27)* Released [Hardcore Alchemy modpack version 0.3.10](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.10) to fix potion recipes
+- *(2019-05-27)* [Hardcore Alchemy mod version 0.3.9](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.9) was released, with improvements to aquatic morphs.
 
 Want to chat and keep up with updates? Check out the [Minecraft Forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments).
 
