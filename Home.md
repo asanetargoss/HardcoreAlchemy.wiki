@@ -117,7 +117,7 @@ You can use these to verify your modpack download has not been corrupted or tamp
 * [Tough As Nails](https://minecraft.curseforge.com/projects/tough-as-nails) by Glitchfiend, Adubbz, and Forstride
 * [Unique Crops](https://minecraft.curseforge.com/projects/unique-crops) by bafomdad
 * [Village Box](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2639366-village-box-build-your-own-village-updated-8-15) by ckhbox
-* [VoidCraft](https://minecraft.curseforge.com/projects/voidcraft) by Tamaized
+* [VoidCraft](https://github.com/TehNut/VoidCraft) by Tamaized
 * [Waila Harvestability](https://minecraft.curseforge.com/projects/waila-harvestability) by squeek502
 * [Wawla - What Are We Looking At](https://minecraft.curseforge.com/projects/wawla-what-are-we-looking-at) by Darkhax and ProfMobius
 * [Webshooter](https://minecraft.curseforge.com/projects/webshooter) by josephcsible
