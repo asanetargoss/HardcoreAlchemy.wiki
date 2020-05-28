@@ -6,6 +6,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](http://www.med
 
 ## Announcements
 
+- *(2020-05-28)* [0.3.13 crash hotfix via capstone mod](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/v0.3.13)
 - *(2019-12-22)* 0.3.12 modpack download should now be easier to find.
 - *(2019-12-14)* Released [Hardcore Alchemy modpack version 0.3.12](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.12), fixing an early game guidebook issue.
 - *(2019-11-29)* Released [Hardcore Alchemy modpack version 0.3.11](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.11) with nature homesickness instinct, magic inhibition, and many fixes. Foamfix no longer has to be installed separately!
