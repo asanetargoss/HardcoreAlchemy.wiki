@@ -6,12 +6,11 @@ Familiar with MultiMC? [Get the latest the modpack instance here](http://www.med
 
 ## Announcements
 
-- *(2020-05-28)* [0.3.13 crash hotfix via capstone mod](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/v0.3.13)
+- *(2020-05-30)* Released [Hardcore Alchemy modpack version 0.3.13](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.13), with a Nether crash fix, and other nice improvements to morphs.
+- *(2020-05-28)* Released Hardcore Alchemy mod version 0.3.13.
 - *(2019-12-22)* 0.3.12 modpack download should now be easier to find.
 - *(2019-12-14)* Released [Hardcore Alchemy modpack version 0.3.12](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.12), fixing an early game guidebook issue.
 - *(2019-11-29)* Released [Hardcore Alchemy modpack version 0.3.11](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.11) with nature homesickness instinct, magic inhibition, and many fixes. Foamfix no longer has to be installed separately!
-- *(2019-05-27)* Released [Hardcore Alchemy modpack version 0.3.10](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.10) to fix potion recipes
-- *(2019-05-27)* [Hardcore Alchemy mod version 0.3.9](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.9) was released, with improvements to aquatic morphs.
 
 Want to chat and keep up with updates? Check out the [Minecraft Forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments).
 
@@ -24,6 +23,8 @@ Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Ge
 ### SHA-256 Hashes
 
 You can use these to verify your modpack download has not been corrupted or tampered with.
+
+**Version 0.3.13** 51b66393a95f00abf9689fb1e32966aa150aaf4d25f5722c712a5134375a0d89
 
 **Version 0.3.12** 35c7109b8f2a0e285980732afdace53d39eba77d4879bb9972ae544c85d6a441
 
@@ -63,6 +64,7 @@ You can use these to verify your modpack download has not been corrupted or tamp
 * [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) by jaredlll08
 * [Deadly Monsters](https://minecraft.curseforge.com/projects/deadly-monsters) by RadexG
 * [Dirt2Path](https://minecraft.curseforge.com/projects/dirt2path) by mallrat208
+* [DominionLib](https://github.com/asanetargoss/DominionLib) by asanetargoss (fork of mclib by mchorse)
 * [OpenBlocks Elevator](https://minecraft.curseforge.com/projects/openblocks-elevator) by VsnGamer and OpenMods
 * [Embers](https://minecraft.curseforge.com/projects/embers) by elucent
 * [Lapis Stays in the Enchanting Table](https://minecraft.curseforge.com/projects/lapis-stays-in-the-enchanting-table) by csb987
@@ -91,7 +93,6 @@ You can use these to verify your modpack download has not been corrupted or tamp
 * [Mantle](https://minecraft.curseforge.com/projects/mantle) by Slime Knights
 * [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
 * [Meme In A Bottle](https://minecraft.curseforge.com/projects/meme-in-a-bottle) by Mrbysco
-* [mclib](https://github.com/mchorse/mclib) by mchorse
 * [ModTweaker](https://minecraft.curseforge.com/projects/modtweaker) by jaredlll08
 * [MTLib](https://minecraft.curseforge.com/projects/mtlib) by jaredlll08
 * [Mystical Agriculture](https://minecraft.curseforge.com/projects/mystical-agriculture) by BlakeBr0
