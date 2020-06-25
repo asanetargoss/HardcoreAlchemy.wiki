@@ -10,6 +10,8 @@
 
 - [Settling In](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Settling-In)
 
+- [Friends and Foes](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Friends-And-Foes)
+
 - [The Nether](https://github.com/asanetargoss/HardcoreAlchemy/wiki/The-Nether)
 
 - [Exploring the Arcane](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Exploring-The-Arcane)
