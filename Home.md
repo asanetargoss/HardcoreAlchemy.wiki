@@ -46,6 +46,7 @@ You can use these to verify your modpack download has not been corrupted or tamp
 * [Aroma1997Core](https://minecraft.curseforge.com/projects/aroma1997core) by Aroma1997
 * [AromaBackup](https://minecraft.curseforge.com/projects/aromabackup) by Aroma1997
 * [Ars Magica 2](https://minecraft.curseforge.com/projects/ars-magica-2) by Mithion and Growlith1223
+* [Aspect Tweaker](https://github.com/asanetargoss/AspectTweaker/releases) by asanetargoss
 * [Astral Sorcery](https://minecraft.curseforge.com/projects/astral-sorcery) by HellFirePvP
 * [AutoRegLib](https://minecraft.curseforge.com/projects/autoreglib) by Vazkii
 * [Baubles](https://minecraft.curseforge.com/projects/baubles) by Azanor
