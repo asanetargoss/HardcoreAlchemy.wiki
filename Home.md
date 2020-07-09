@@ -6,11 +6,11 @@ Familiar with MultiMC? [Get the latest the modpack instance here](http://www.med
 
 ## Announcements
 
+- *(2020-06-08)* Released Hardcore Alchemy mod version 0.4.0.
 - *(2020-05-30)* Released [Hardcore Alchemy modpack version 0.3.13](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.13), with a Nether crash fix, and other nice improvements to morphs.
 - *(2020-05-28)* Released Hardcore Alchemy mod version 0.3.13.
 - *(2019-12-22)* 0.3.12 modpack download should now be easier to find.
 - *(2019-12-14)* Released [Hardcore Alchemy modpack version 0.3.12](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.12), fixing an early game guidebook issue.
-- *(2019-11-29)* Released [Hardcore Alchemy modpack version 0.3.11](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.11) with nature homesickness instinct, magic inhibition, and many fixes. Foamfix no longer has to be installed separately!
 
 Want to chat and keep up with updates? Check out the [Minecraft Forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments).
 
