@@ -2,7 +2,7 @@ The Hardcore Alchemy modpack is a hardcore/magic/survival modpack. The guide to 
 
 Not sure where to start? Check out the [Getting Started guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
 
-Familiar with MultiMC? [Get the latest the modpack instance here](#Down).
+Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and-hashes).
 
 ## Announcements
 
