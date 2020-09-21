@@ -2,10 +2,11 @@ The Hardcore Alchemy modpack is a hardcore/magic/survival modpack. The guide to 
 
 Not sure where to start? Check out the [Getting Started guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
 
-Familiar with MultiMC? [Get the latest the modpack instance here](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack).
+Familiar with MultiMC? [Get the latest the modpack instance here](#Down).
 
 ## Announcements
 
+- *(2020-09-20)* Released [Hardcore Alchemy modpack version 0.4.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.0), with morph configuration overhaul and helpful guidebook tips.
 - *(2020-06-08)* Released Hardcore Alchemy mod version 0.4.0.
 - *(2020-05-30)* Released [Hardcore Alchemy modpack version 0.3.13](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.13), with a Nether crash fix, and other nice improvements to morphs.
 - *(2020-05-28)* Released Hardcore Alchemy mod version 0.3.13.
@@ -22,7 +23,9 @@ Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Ge
 
 ### SHA-256 Hashes
 
-You can use these to verify your modpack download has not been corrupted or tampered with.
+You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
+
+**Version 0.4.0** ef0c9f42f231d85d154bfc38cec857eb0523bbdf017b86f68fabcd8724d9a424
 
 **Version 0.3.13** 51b66393a95f00abf9689fb1e32966aa150aaf4d25f5722c712a5134375a0d89
 

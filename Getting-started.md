@@ -7,7 +7,7 @@ Hardcore Alchemy is a somewhat lightweight 1.10.2 modpack with just under 100 mo
 ## Modpack Installation/Upgrade Guide
 
 1. **Install MultiMC** if you don't have it already. See a lower section on how to install MultiMC.
-1. **Download [the latest version of the modpack zip folder](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)**
+1. **Download [the latest version of the modpack zip folder](https://github.com/asanetargoss/HardcoreAlchemy/wiki#Down)**
 2. **Import the modpack** zip file into MultiMC. This is done by clicking "Add Instance" in the upper left corner of the MultiMC window and selecting the import option. A new instance icon will appear labeled with "Hardcore Alchemy" plus the version number
 4. **If you are upgrading**, open the minecraft/ folder in your new instance, and copy your saves/ folder from the minecraft/ folder of your old instance. You will probably also want to copy over options.txt to keep your keybindings, and the screenshots/ and backups/ folders according to your personal preference.
 4. **Launch the pack**, by double-clicking on the modpack instance icon. You're off!
