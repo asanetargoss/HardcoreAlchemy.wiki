@@ -6,7 +6,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
-- *(2020-09-20)* Released [Hardcore Alchemy modpack version 0.4.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.0), with morph configuration overhaul and helpful guidebook tips.
+- *(2020-09-20)* Released [Hardcore Alchemy modpack version 0.4.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.0), with Nether Homesickness instinct, morph configuration overhaul, and helpful guidebook tips.
 - *(2020-06-08)* Released Hardcore Alchemy mod version 0.4.0.
 - *(2020-05-30)* Released [Hardcore Alchemy modpack version 0.3.13](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.13), with a Nether crash fix, and other nice improvements to morphs.
 - *(2020-05-28)* Released Hardcore Alchemy mod version 0.3.13.

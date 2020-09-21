@@ -5,6 +5,7 @@
 
 ## Hardcore Alchemy Mod Changelog (0.4.0)
 
+- Added a new Nether Homesickness instinct, causing nether morphs deprived of their native home to struggle to maintain their internal temperature
 - A randomly occurring initialization crash has been fixed when initializing mob data
 - The Blood Magic rituals now properly disable on death... for real this time
 - The Astral Sorcery attunement reset now properly syncs to the client on death
