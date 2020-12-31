@@ -8,6 +8,6 @@
 
 - Updated to fix compatibility crash Changeling 1.2.3. This is unfortunately a breaking change and older versions of Changeling will not work with this version.
 - Added the incantation "CHANGE", which when spoken aloud by a human player, causes them to forcefully and permanently morph into a nearby creature
-- Added the Dimensional Flux effect when the player touches a nether portal or switches dimensions. The effect makes the player immune to damage but also prevents them from interacting things.
+- Added the Dimensional Flux effect when the player touches a nether portal or switches dimensions. The effect makes the player immune to damage but also prevents them from interacting with things.
 - Updated the guidebook with the new features
 - Fixed crashes
