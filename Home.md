@@ -43,6 +43,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 
 * [Ad Inferos](https://minecraft.curseforge.com/projects/ad-inferos) by superdextor
 * [Alchemic Ash](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2631666-alchemic-ash-2-4-alchemy-automation-flight-magic) by Levi_Kornelsen
+* Alchemic Patch by asanetargoss
 * Animus ([custom build used](https://github.com/asanetargoss/Animus/releases)) ([original](https://minecraft.curseforge.com/projects/animus) by TeamDman)
 * [AppleCore](https://minecraft.curseforge.com/projects/applecore) by squeek502
 * [AppleSkin](https://minecraft.curseforge.com/projects/appleskin) by squeek502
