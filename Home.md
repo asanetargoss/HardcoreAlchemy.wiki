@@ -6,6 +6,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(TBD)* Released [Hardcore Alchemy modpack version 0.4.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.1), with "CHANGE" incantation and dimensional flux effect.
 - *(2020-09-20)* Released [Hardcore Alchemy modpack version 0.4.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.0), with Nether Homesickness instinct, morph configuration overhaul, and helpful guidebook tips.
 - *(2020-06-08)* Released Hardcore Alchemy mod version 0.4.0.
 - *(2020-05-30)* Released [Hardcore Alchemy modpack version 0.3.13](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.13), with a Nether crash fix, and other nice improvements to morphs.
@@ -24,6 +25,8 @@ Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Ge
 ### SHA-256 Hashes
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
+
+**Version 0.4.1** 56fd7bbf3889aab8958f5eca558094bbcc73a7ed45a7390e67503e6b72d8583f
 
 **Version 0.4.0** ef0c9f42f231d85d154bfc38cec857eb0523bbdf017b86f68fabcd8724d9a424
 
