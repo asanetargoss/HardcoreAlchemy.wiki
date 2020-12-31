@@ -70,7 +70,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [CompatLayer](https://minecraft.curseforge.com/projects/compatlayer) by McJty
 * [Cooking for Blockheads](https://minecraft.curseforge.com/projects/cooking-for-blockheads) by BlayTheNinth
 * [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) by jaredlll08
-* [Deadly Monsters](https://minecraft.curseforge.com/projects/deadly-monsters) by RadexG
+* Deadly Monsters ([custom build used](https://github.com/asanetargoss/deadly-monsters/releases)) ([original](https://minecraft.curseforge.com/projects/deadly-monsters) by RadexG)
 * [Dirt2Path](https://minecraft.curseforge.com/projects/dirt2path) by mallrat208
 * [DominionLib](https://github.com/asanetargoss/DominionLib) by asanetargoss (fork of mclib by mchorse)
 * [OpenBlocks Elevator](https://minecraft.curseforge.com/projects/openblocks-elevator) by VsnGamer and OpenMods
