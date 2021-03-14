@@ -6,13 +6,11 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2021-03-14)* Released [Hardcore Alchemy modpack version 0.5.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.5.0), with nutrition overlay, upgrade guide, inventory shuffle fix, and lots more bugfixes.
 - *(2021-01-01)* Released [Hardcore Alchemy modpack version 0.4.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.1), with "CHANGE" incantation, dimensional flux effect, and a few fixes for unfair deaths/crashes.
 - *(2020-09-20)* Released [Hardcore Alchemy modpack version 0.4.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.0), with Nether Homesickness instinct, morph configuration overhaul, and helpful guidebook tips.
 - *(2020-06-08)* Released Hardcore Alchemy mod version 0.4.0.
 - *(2020-05-30)* Released [Hardcore Alchemy modpack version 0.3.13](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.13), with a Nether crash fix, and other nice improvements to morphs.
-- *(2020-05-28)* Released Hardcore Alchemy mod version 0.3.13.
-- *(2019-12-22)* 0.3.12 modpack download should now be easier to find.
-- *(2019-12-14)* Released [Hardcore Alchemy modpack version 0.3.12](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.12), fixing an early game guidebook issue.
 
 Want to chat and keep up with updates? Check out the [Minecraft Forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments).
 
@@ -25,6 +23,8 @@ Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Ge
 ### SHA-256 Hashes
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
+
+**Version 0.5.0** 88500420325d7bc38113cbfdb056c35dec54e96bda2502f2a5d1f5f5b6d0906a
 
 **Version 0.4.1** 56fd7bbf3889aab8958f5eca558094bbcc73a7ed45a7390e67503e6b72d8583f
 
@@ -97,6 +97,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Just Enough Resources](https://minecraft.curseforge.com/projects/just-enough-resources-jer) by Way2muchnoise
 * [Keyboard Wizard](https://minecraft.curseforge.com/projects/keyboard-wizard) by mrnerdy42
 * [Klee Slabs](https://minecraft.curseforge.com/projects/kleeslabs) by BlayTheNinth
+* Kill it With Fire by asanetargoss
 * [Life Drain](https://minecraft.curseforge.com/projects/life-drain) by WolfieWaffle
 * [Mantle](https://minecraft.curseforge.com/projects/mantle) by Slime Knights
 * [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
