@@ -18,8 +18,15 @@ Hardcore Alchemy is a somewhat lightweight 1.10.2 modpack with just under 100 mo
 
 1. **Install [Java 8](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)** if you don't have it already. (The vanilla Minecraft launcher uses a separate Java version that won't work with this guide).
 1. **Install MultiMC from [multimc.org](https://multimc.org/)**
-1. **Launch MultiMC**. If you are using Windows 10 and have a dedicated GPU, you should right click the application icon, mouse over "Run with graphics processor," and select the best option (generally Nvidia or AMD) to make sure you are getting the best performance (this is because Windows 10 does not recognize MultiMC as game software).
+1. **Launch MultiMC**. If you are using Windows 10 and have a dedicated GPU available, you should right click the application icon, mouse over "Run with graphics processor," and select the best option (generally Nvidia or AMD) to make sure you are getting the best performance (this is because Windows 10 does not recognize MultiMC as game software).
+    - Note: If your computer is *always* using your dedicated graphics card, you don't have to configure graphics for MultiMC
 1. **Make sure MultiMC is using Java 8**. If MultiMC does not detect Java, you will need to tell MultiMC where it is located. Ask a search engine "java installation location [your operating system]". Within MultiMC, click on the Settings button, go to the Java tab, and where it says "Java path," select the location of your java.exe or Mac/Linux equivalent.
+1. **(Linux only) Make sure MultiMC is using your dedicated GPU**. If you are using Linux and have a dedicated GPU available, you may be able to make all instances launched from MultiMC use your dedicated GPU by changing your global wrapper command setting. Within MultiMC, click on the Settings button, go to the Custom Commands tab, and where it says, "Wrapper command," enter a command that will set up the appropriate environment and then launch Java with the launch arguments provided by MultiMC. Examples below:
+    - **Nvidia Optimus** - A correct wrapper command for Nvidia Optimus is: `sh -c "export __NV_PRIME_RENDER_OFFLOAD=1; export __GLX_VENDOR_LIBRARY_NAME=\"nvidia\"; export __VK_LAYER_NV_optimus=\"NVIDIA_only\"; exec $INST_JAVA \"$@\""`
+    - **General** - The general form of a wrapper command that does stuff and then launches the game will always include two parts: `$INST_JAVA` and `@`
+        - `$INST_JAVA` is how MultiMC tells your command to launch Java
+        - `$@` is how MultiMC tells your command what java arguments to use to launch the game. It should usually be enclosed in quotes
+    - Note: If your computer is *always* using your dedicated graphics card, you don't have to configure graphics for MultiMC
 
 ## Troubleshooting framerate
 
