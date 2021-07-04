@@ -11,5 +11,5 @@ Embers has received a large update. Old worlds are not compatible, and there is 
 
 ## Hardcore Alchemy Mod Changelog (0.6.0)
 
-- Ars Magica mana will no longer regenerate in the Nether, and the mana regeneration rate in the overworld is now dependent on the amount of vis in the aura.
+- Ars Magica mana will no longer regenerate outside the overworld, and the mana regeneration rate in the overworld is now dependent on the amount of vis in the aura.
 - The Dimensional Flux potion has been renamed to Voidfade
