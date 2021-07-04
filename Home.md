@@ -6,7 +6,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
-- *(2021-07-03)* Released [Hardcore Alchemy modpack version 0.6.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.0), with a new version of Embers, Embers/Thaumcraft metal integration, and a nerf to Ars Magica spellcasting in the Nether.
+- *(2021-07-03)* Released [Hardcore Alchemy modpack version 0.6.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.0), with a new version of Embers, Embers/Thaumcraft metal integration, and a nerf to Ars Magica spellcasting outside the overworld.
 - *(2021-03-14)* Released [Hardcore Alchemy modpack version 0.5.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.5.0), with nutrition overlay, upgrade guide, inventory shuffle fix, and lots more bugfixes.
 - *(2021-01-01)* Released [Hardcore Alchemy modpack version 0.4.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.1), with "CHANGE" incantation, dimensional flux effect, and a few fixes for unfair deaths/crashes.
 - *(2020-09-20)* Released [Hardcore Alchemy modpack version 0.4.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.0), with Nether Homesickness instinct, morph configuration overhaul, and helpful guidebook tips.
