@@ -92,7 +92,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Just Enough HarvestCraft (JEHC)](https://minecraft.curseforge.com/projects/just-enough-harvestcraft) by mrAppleXZ
 * [Just Enough Items (JEI)](https://minecraft.curseforge.com/projects/just-enough-items-jei) by mezz
 * [Just Enough Resources](https://minecraft.curseforge.com/projects/just-enough-resources-jer) by Way2muchnoise
-* [Keyboard Wizard](https://minecraft.curseforge.com/projects/keyboard-wizard) by mrnerdy42
+* Keyboard Wizard ([custom build used](https://github.com/asanetargoss/Keyboard-Wizard)) ([original](https://github.com/MrNerdy42/Keyboard-Wizard/releases/tag/1.5) by mrnerdy42)
 * Kill it With Fire by asanetargoss
 * [Klee Slabs](https://minecraft.curseforge.com/projects/kleeslabs) by BlayTheNinth
 * [Lapis Stays in the Enchanting Table](https://minecraft.curseforge.com/projects/lapis-stays-in-the-enchanting-table) by csb987
