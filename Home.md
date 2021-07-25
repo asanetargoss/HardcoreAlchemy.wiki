@@ -70,9 +70,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * Deadly Monsters ([custom build used](https://github.com/asanetargoss/deadly-monsters/releases)) ([original](https://minecraft.curseforge.com/projects/deadly-monsters) by RadexG)
 * [Dirt2Path](https://minecraft.curseforge.com/projects/dirt2path) by mallrat208
 * [DominionLib](https://github.com/asanetargoss/DominionLib) by asanetargoss (fork of mclib by mchorse)
-* [OpenBlocks Elevator](https://minecraft.curseforge.com/projects/openblocks-elevator) by VsnGamer and OpenMods
 * [Embers](https://minecraft.curseforge.com/projects/embers) by elucent
-* [Lapis Stays in the Enchanting Table](https://minecraft.curseforge.com/projects/lapis-stays-in-the-enchanting-table) by csb987
 * [Ender Zoo](https://minecraft.curseforge.com/projects/ender-zoo) by CrazyPants
 * Ex Nihilo Omnia ([custom build used](https://github.com/asanetargoss/ExNihiloOmnia/releases)) ([original](https://minecraft.curseforge.com/projects/ex-nihilo-omnia) by Raven2396)
 * [ExpandedBonemeal](https://minecraft.curseforge.com/projects/expandedbonemeal) by josephcsible
@@ -80,7 +78,6 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Farming for Blockheads](https://minecraft.curseforge.com/projects/farming-for-blockheads) by BlayTheNinth
 * [Fast Leaf Decay](https://minecraft.curseforge.com/projects/fast-leaf-decay) by Olafski
 * [FoamFix](http://asie.pl/) by asiekierka
-* [Shadowfacts' Forgelin](https://minecraft.curseforge.com/projects/shadowfacts-forgelin) by shadowfacsmc
 * [Guide-API](https://minecraft.curseforge.com/projects/guide-api) by TehNut
 * [Hardcore Alchemy](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
 * [Hwyla](https://minecraft.curseforge.com/projects/hwyla) by TehNut
@@ -88,17 +85,18 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Inventory Tweaks](https://minecraft.curseforge.com/projects/inventory-tweaks) by Kobata
 * [Iron Backpacks](https://minecraft.curseforge.com/projects/iron-backpacks) by gr8pefish
 * [Item Scroller](https://minecraft.curseforge.com/projects/item-scroller) by masa
+* [Jon's Useless Mod](https://minecraft.curseforge.com/projects/jons-useless-mod) by Jon
 * [Just Enough HarvestCraft (JEHC)](https://minecraft.curseforge.com/projects/just-enough-harvestcraft) by mrAppleXZ
 * [Just Enough Items (JEI)](https://minecraft.curseforge.com/projects/just-enough-items-jei) by mezz
-* [Jon's Useless Mod](https://minecraft.curseforge.com/projects/jons-useless-mod) by Jon
 * [Just Enough Resources](https://minecraft.curseforge.com/projects/just-enough-resources-jer) by Way2muchnoise
 * [Keyboard Wizard](https://minecraft.curseforge.com/projects/keyboard-wizard) by mrnerdy42
-* [Klee Slabs](https://minecraft.curseforge.com/projects/kleeslabs) by BlayTheNinth
 * Kill it With Fire by asanetargoss
+* [Klee Slabs](https://minecraft.curseforge.com/projects/kleeslabs) by BlayTheNinth
+* [Lapis Stays in the Enchanting Table](https://minecraft.curseforge.com/projects/lapis-stays-in-the-enchanting-table) by csb987
 * [Life Drain](https://minecraft.curseforge.com/projects/life-drain) by WolfieWaffle
 * [Mantle](https://minecraft.curseforge.com/projects/mantle) by Slime Knights
-* [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
 * [Meme In A Bottle](https://minecraft.curseforge.com/projects/meme-in-a-bottle) by Mrbysco
+* [Minecraft Comes Alive](http://www.radix-shock.com/mca--overview.html) by WildBamaBoy
 * [ModTweaker](https://minecraft.curseforge.com/projects/modtweaker) by jaredlll08
 * [MTLib](https://minecraft.curseforge.com/projects/mtlib) by jaredlll08
 * [Mystical Agriculture](https://minecraft.curseforge.com/projects/mystical-agriculture) by BlakeBr0
@@ -107,20 +105,22 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Not Enough Potions](https://minecraft.curseforge.com/projects/not-enough-potions) by Tmtravlr
 * [Not Enough Wands](https://minecraft.curseforge.com/projects/not-enough-wands) by romelo333
 * Nutrition ([custom build used](https://github.com/asanetargoss/Nutrition/releases)) ([original](https://github.com/WesCook/Nutrition) by WesCook)
+* [OpenBlocks Elevator](https://minecraft.curseforge.com/projects/openblocks-elevator) by VsnGamer and OpenMods
 * [Pam's HarvestCraft](https://minecraft.curseforge.com/projects/pams-harvestcraft) by MatrexsVigil and Rhodox
 * [Potion Core](https://minecraft.curseforge.com/projects/potion-core) by Tmtravlr
 * [ProjectE](https://minecraft.curseforge.com/projects/projecte) by sinkillerj
 * [Quark](https://minecraft.curseforge.com/projects/quark) by Vazkii
 * [RadixCore](https://minecraft.curseforge.com/projects/radixcore) by WildBamaBoy
 * [Rainbow Oak Trees](https://minecraft.curseforge.com/projects/rainbow-oak-trees) by csb987 and Benimatic
+* [Shadowfacts' Forgelin](https://minecraft.curseforge.com/projects/shadowfacts-forgelin) by shadowfacsmc
 * [Sophisticated Wolves](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1288717-sophisticated-wolves) by NightKosh
-* [Thaumcraft](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1292130-thaumcraft-6-1-beta26-no-longer-being-developed) by Azanor
-* [The Spice of Life](https://minecraft.curseforge.com/projects/the-spice-of-life) by squeek502
 * [Stalker Creepers](https://minecraft.curseforge.com/projects/stalker-creepers) by AtomicStryker
-* [SwingThroughGrass](https://minecraft.curseforge.com/projects/swingthroughgrass) by exidex
 * [Survival Tweaks](https://minecraft.curseforge.com/projects/survival-tweaks) by SoraZodia
+* [SwingThroughGrass](https://minecraft.curseforge.com/projects/swingthroughgrass) by exidex
 * [TamModized](https://minecraft.curseforge.com/projects/tammodized) by Tamaized
 * [TeleToro](https://minecraft.curseforge.com/projects/teletoro) by ToroCraft
+* [Thaumcraft](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1292130-thaumcraft-6-1-beta26-no-longer-being-developed) by Azanor
+* [The Spice of Life](https://minecraft.curseforge.com/projects/the-spice-of-life) by squeek502
 * [Think Big Core](https://minecraft.curseforge.com/projects/think-big-core) by superdextor
 * [Tough As Nails](https://minecraft.curseforge.com/projects/tough-as-nails) by Glitchfiend, Adubbz, and Forstride
 * [Unique Crops](https://minecraft.curseforge.com/projects/unique-crops) by bafomdad
