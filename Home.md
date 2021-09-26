@@ -6,13 +6,9 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
-- *(TBD)* Released [Hardcore Alchemy modpack version 0.6.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.1), with [FEATURES TBD].
+- *(2021-09-26)* Released [Hardcore Alchemy modpack version 0.6.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.1), with dimensional flux crystals, more modded wood recipes, and a change to how reeds cope with winter.
 - *(2021-07-03)* Released [Hardcore Alchemy modpack version 0.6.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.0), with a new version of Embers, Embers/Thaumcraft metal integration, and a nerf to Ars Magica spellcasting outside the overworld.
 - *(2021-03-14)* Released [Hardcore Alchemy modpack version 0.5.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.5.0), with nutrition overlay, upgrade guide, inventory shuffle fix, and lots more bugfixes.
-- *(2021-01-01)* Released [Hardcore Alchemy modpack version 0.4.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.1), with "CHANGE" incantation, dimensional flux effect, and a few fixes for unfair deaths/crashes.
-- *(2020-09-20)* Released [Hardcore Alchemy modpack version 0.4.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.4.0), with Nether Homesickness instinct, morph configuration overhaul, and helpful guidebook tips.
-- *(2020-06-08)* Released Hardcore Alchemy mod version 0.4.0.
-- *(2020-05-30)* Released [Hardcore Alchemy modpack version 0.3.13](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.3.13), with a Nether crash fix, and other nice improvements to morphs.
 
 Want to chat and keep up with updates? Check out the [Minecraft Forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments).
 
@@ -26,7 +22,7 @@ Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Ge
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
 
-**Version 0.6.1** TBD
+**Version 0.6.1** 719aaf83b92e3ef199af41d8e7103561e8d27ff7afc2f9135b3fcc725757fbeb
 
 **Version 0.6.0** 370be39be3e9d38ff4c5cee42f76f0010cd11f156afe17fb9e4a6b0ea817f25b
 
@@ -52,7 +48,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [AppleSkin](https://minecraft.curseforge.com/projects/appleskin) by squeek502
 * [Aroma1997Core](https://minecraft.curseforge.com/projects/aroma1997core) by Aroma1997
 * [AromaBackup](https://minecraft.curseforge.com/projects/aromabackup) by Aroma1997
-* [Ars Magica 2](https://minecraft.curseforge.com/projects/ars-magica-2) by Mithion and Growlith1223
+* Ars Magica 2 ([custom build used](https://github.com/asanetargoss/ArsMagica2)) ([original](https://minecraft.curseforge.com/projects/ars-magica-2) by Mithion and Growlith1223)
 * [Aspect Tweaker](https://github.com/asanetargoss/AspectTweaker/releases) by asanetargoss
 * [Astral Sorcery](https://minecraft.curseforge.com/projects/astral-sorcery) by HellFirePvP
 * [AutoRegLib](https://minecraft.curseforge.com/projects/autoreglib) by Vazkii
