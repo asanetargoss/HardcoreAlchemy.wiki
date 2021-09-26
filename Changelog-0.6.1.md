@@ -13,7 +13,7 @@
 - Added dimensional flux crystals
 - Added the potion of voidfade
 - The bottom blocks of reeds no longer uproot due to ice, but as a tradeoff, reeds and cacti no longer grow in winter (they may still grow if there are heating coils from Tough As Nails nearby, although I haven't tested this)
-- Fixed AI bug causing polar bears to attack players morphed as chickens
+- Fixed AI bug causing polar bears to attack morphed players
 - Fixed the fish swarm rendering as a white cube
 <!-- - Added upgrade guide for 0.6.1 -->
 <!-- - Fixed Maven build dependencies -->
