@@ -6,6 +6,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2021-11-06)* Released Hardcore Alchemy mod suite version 0.7.0. The capstone mod has been split up into several smaller mods, for easier maintenence. Because there are no new features, there will not be a modpack release for this version.
 - *(2021-09-26)* Released [Hardcore Alchemy modpack version 0.6.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.1), with dimensional flux crystals, more modded wood recipes, and a change to how reeds cope with winter.
 - *(2021-07-03)* Released [Hardcore Alchemy modpack version 0.6.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.0), with a new version of Embers, Embers/Thaumcraft metal integration, and a nerf to Ars Magica spellcasting outside the overworld.
 - *(2021-03-14)* Released [Hardcore Alchemy modpack version 0.5.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.5.0), with nutrition overlay, upgrade guide, inventory shuffle fix, and lots more bugfixes.
@@ -78,7 +79,12 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Fast Leaf Decay](https://minecraft.curseforge.com/projects/fast-leaf-decay) by Olafski
 * [FoamFix](http://asie.pl/) by asiekierka
 * [Guide-API](https://minecraft.curseforge.com/projects/guide-api) by TehNut
-* [Hardcore Alchemy](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
+* [Hardcore Alchemy Core](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
+* [Hardcore Alchemy Tweaks](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
+* [Hardcore Alchemy Creatures](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
+* [Hardcore Alchemy Magic](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
+* [Hardcore Alchemy Survival](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
+* [Hardcore Alchemy Modpack mod](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
 * [Hwyla](https://minecraft.curseforge.com/projects/hwyla) by TehNut
 * Iberia ([custom build used](https://github.com/asanetargoss/iberia/releases)) ([original](https://minecraft.curseforge.com/projects/iberia) by gibraltarMC)
 * [Inventory Tweaks](https://minecraft.curseforge.com/projects/inventory-tweaks) by Kobata
