@@ -6,6 +6,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2021-11-21)* Released Hardcore Alchemy mod suite version 0.7.1. This release mainly fixes bugs introduced by version 0.7.0 of the mod suite. Because 0.7.0 did not add new features, there will not be a modpack release for this version.
 - *(2021-11-06)* Released Hardcore Alchemy mod suite version 0.7.0. The capstone mod has been split up into several smaller mods, for easier maintenence. Because there are no new features, there will not be a modpack release for this version.
 - *(2021-09-26)* Released [Hardcore Alchemy modpack version 0.6.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.1), with dimensional flux crystals, more modded wood recipes, and a change to how reeds cope with winter.
 - *(2021-07-03)* Released [Hardcore Alchemy modpack version 0.6.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.0), with a new version of Embers, Embers/Thaumcraft metal integration, and a nerf to Ars Magica spellcasting outside the overworld.
