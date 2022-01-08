@@ -1,4 +1,4 @@
-**WARNING:** A severe security problem in the Java library log4j has been found. In order to fix this security problem FOR YOUR CLIENT ONLY, please update MultiMC and restart MultiMC, to get an updated version of log4j with security mitigations. [More information here](https://multimc.org/posts/log4j-remote-execution.html). Please note that Hardcore Alchemy does not officially run on multiplayer (either LAN or dedicated), and has not been tested with other launchers besides MultiMC. Nevertheless, please do not even attempt to run Hardcore Alchemy on multiplayer, as it will immediately put your computers at risk of being hacked (UNLESS you are 100% sure that all computers involved are running a version of log4j that has the security patch. But seriously, do you really want to take that risk? Just don't do it). I will keep you informed if the security situation changes.
+**Security warning:** If you are playing Hardcore Alchemy on a launcher other than MultiMC, or are attempting to run Hardcore Alchemy in multiplayer (not recommended), please [read this guide](https://asanetargoss.com/pages/log4j.md.html) to understand the security risks.
 
 # Getting Started
 
