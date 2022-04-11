@@ -6,6 +6,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2022-04-10)* Released [Hardcore Alchemy modpack version 0.7.2](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2), with a brand new health upgrade system, 0.7.2 Upgrade Guide, and various small improvements and fixes.
 - *(2022-01-07)* log4j security update: I have done security testing and have confirmed that the latest version of MultiMC is safe from the log4j vulnerability in Minecraft 1.10.2. However, Minecraft servers can still get hacked. If you are playing Hardcore Alchemy on a launcher other than MultiMC, or are attempting to run Hardcore Alchemy in multiplayer (not recommended), please [read this guide](https://asanetargoss.com/pages/log4j.md.html) to understand the security risks.
 - *(2021-12-10)* A severe security problem in the Java library log4j has been found. Please update MultiMC and restart MultiMC, to get an updated version of log4j with security mitigations.
 - *(2021-11-21)* Released Hardcore Alchemy mod suite version 0.7.1. This release mainly fixes bugs introduced by version 0.7.0 of the mod suite. Because 0.7.0 did not add new features, there will not be a modpack release for this version.
@@ -27,6 +28,8 @@ Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Ge
 ### SHA-256 Hashes
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
+
+**Version 0.7.2** e58299348f0a37244e6eba546c7ef163cc42cb58529317d086d98f2c29e8ddda
 
 **Version 0.6.1** 719aaf83b92e3ef199af41d8e7103561e8d27ff7afc2f9135b3fcc725757fbeb
 
@@ -125,6 +128,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Shadowfacts' Forgelin](https://minecraft.curseforge.com/projects/shadowfacts-forgelin) by shadowfacsmc
 * [Sophisticated Wolves](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1288717-sophisticated-wolves) by NightKosh
 * [Stalker Creepers](https://minecraft.curseforge.com/projects/stalker-creepers) by AtomicStryker
+* [Stuff A Sock In It](https://www.curseforge.com/minecraft/mc-mods/stuff-a-sock-in-it) by Darkhax
 * [Survival Tweaks](https://minecraft.curseforge.com/projects/survival-tweaks) by SoraZodia
 * [SwingThroughGrass](https://minecraft.curseforge.com/projects/swingthroughgrass) by exidex
 * [TamModized](https://minecraft.curseforge.com/projects/tammodized) by Tamaized
