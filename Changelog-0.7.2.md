@@ -10,8 +10,8 @@
 - Fixed incorrect metal plate recipes in the Thaumonomicon
 - Fixed a Voidcraft crash on world load which was particularly common when playing offline
 - Improved the guidebook
-- Hide/disable some unused items/blocks. These were mainly related to some enthusiastic Embers ore compatibility. You may see a missing IDs message upon world load. This is normal.
-- Reduce spawning of quartz in overworld caused by new Embers worldgen
+- Hid/disabled some unused items/blocks. These were mainly related to some enthusiastic Embers ore compatibility. You may see a missing IDs message upon world load. This is normal.
+- Reduced spawning of quartz in overworld caused by new Embers worldgen
 - Disabled Forge version checking and some telemetry
 - Added Stuff A Sock In It (SASIT) to reduce some logging.
 
