@@ -18,6 +18,8 @@
 
 - [A Calculated Risk](https://github.com/asanetargoss/HardcoreAlchemy/wiki/A-Calculated-Risk)
 
+- [Curiosities](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Curiosities)
+
 **Modpack Info**
 
 - [Getting Started](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started)
