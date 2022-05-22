@@ -6,14 +6,9 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2022-05-22)* Released [Hardcore Alchemy modpack version 0.7.3](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3), a hotfix fixing a bug which could cause players to get stuck as a morph, and beginning to prepare the modpack for the FTB Launcher. Wondering what that means? More information is in the changelog!
 - *(2022-04-10)* Released [Hardcore Alchemy modpack version 0.7.2](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2), with a brand new health upgrade system, 0.7.2 Upgrade Guide, and various small improvements and fixes.
 - *(2022-01-07)* log4j security update: I have done security testing and have confirmed that the latest version of MultiMC is safe from the log4j vulnerability in Minecraft 1.10.2. However, Minecraft servers can still get hacked. If you are playing Hardcore Alchemy on a launcher other than MultiMC, or are attempting to run Hardcore Alchemy in multiplayer (not recommended), please [read this guide](https://asanetargoss.com/pages/log4j.md.html) to understand the security risks.
-- *(2021-12-10)* A severe security problem in the Java library log4j has been found. Please update MultiMC and restart MultiMC, to get an updated version of log4j with security mitigations.
-- *(2021-11-21)* Released Hardcore Alchemy mod suite version 0.7.1. This release mainly fixes bugs introduced by version 0.7.0 of the mod suite. Because 0.7.0 did not add new features, there will not be a modpack release for this version.
-- *(2021-11-06)* Released Hardcore Alchemy mod suite version 0.7.0. The capstone mod has been split up into several smaller mods, for easier maintenence. Because there are no new features, there will not be a modpack release for this version.
-- *(2021-09-26)* Released [Hardcore Alchemy modpack version 0.6.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.1), with dimensional flux crystals, more modded wood recipes, and a change to how reeds cope with winter.
-- *(2021-07-03)* Released [Hardcore Alchemy modpack version 0.6.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.6.0), with a new version of Embers, Embers/Thaumcraft metal integration, and a nerf to Ars Magica spellcasting outside the overworld.
-- *(2021-03-14)* Released [Hardcore Alchemy modpack version 0.5.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.5.0), with nutrition overlay, upgrade guide, inventory shuffle fix, and lots more bugfixes.
 
 Want to chat and keep up with updates? Check out the [Minecraft Forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments).
 
@@ -29,30 +24,32 @@ Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Ge
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
 
-**Version 0.7.2** e58299348f0a37244e6eba546c7ef163cc42cb58529317d086d98f2c29e8ddda
+**Version 0.7.3** `6ececd4ff405d779a0cba4a6522aebf0ddd411861a481843e37bb16c8edd07fa`
 
-**Version 0.6.1** 719aaf83b92e3ef199af41d8e7103561e8d27ff7afc2f9135b3fcc725757fbeb
+**Version 0.7.2** `e58299348f0a37244e6eba546c7ef163cc42cb58529317d086d98f2c29e8ddda`
 
-**Version 0.6.0** 370be39be3e9d38ff4c5cee42f76f0010cd11f156afe17fb9e4a6b0ea817f25b
+**Version 0.6.1** `719aaf83b92e3ef199af41d8e7103561e8d27ff7afc2f9135b3fcc725757fbeb`
 
-**Version 0.5.0** 88500420325d7bc38113cbfdb056c35dec54e96bda2502f2a5d1f5f5b6d0906a
+**Version 0.6.0** `370be39be3e9d38ff4c5cee42f76f0010cd11f156afe17fb9e4a6b0ea817f25b`
 
-**Version 0.4.1** 56fd7bbf3889aab8958f5eca558094bbcc73a7ed45a7390e67503e6b72d8583f
+**Version 0.5.0** `88500420325d7bc38113cbfdb056c35dec54e96bda2502f2a5d1f5f5b6d0906a`
 
-**Version 0.4.0** ef0c9f42f231d85d154bfc38cec857eb0523bbdf017b86f68fabcd8724d9a424
+**Version 0.4.1** `56fd7bbf3889aab8958f5eca558094bbcc73a7ed45a7390e67503e6b72d8583f`
+
+**Version 0.4.0** `ef0c9f42f231d85d154bfc38cec857eb0523bbdf017b86f68fabcd8724d9a424`
 
 **Version 0.3.8** One of the following:
-- 9acafb8bca049c530f7a8224637d2e8808b015dad24c3e33cd63010a87c89489
-- 2e617df8dc8df22973812eb121de3f5c2b6f44c8fe092fbaa6a0652f795bda60
+- `9acafb8bca049c530f7a8224637d2e8808b015dad24c3e33cd63010a87c89489`
+- `2e617df8dc8df22973812eb121de3f5c2b6f44c8fe092fbaa6a0652f795bda60`
 
-**Version 0.3.7** 5efa6738cd47c4885df1d4aa79499a92616e546feeeeb640a2a21849cb19a66b
+**Version 0.3.7** `5efa6738cd47c4885df1d4aa79499a92616e546feeeeb640a2a21849cb19a66b`
 
 ## Mod List
 
 * [Ad Inferos](https://minecraft.curseforge.com/projects/ad-inferos) by superdextor
 * [Alchemic Ash](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2631666-alchemic-ash-2-4-alchemy-automation-flight-magic) by Levi_Kornelsen
 * Alchemic Patch by asanetargoss
-* Animus ([custom build used](https://github.com/asanetargoss/Animus/releases)) ([original](https://minecraft.curseforge.com/projects/animus) by TeamDman)
+* [Animus](https://minecraft.curseforge.com/projects/animus) by TeamDman
 * [AppleCore](https://minecraft.curseforge.com/projects/applecore) by squeek502
 * [AppleSkin](https://minecraft.curseforge.com/projects/appleskin) by squeek502
 * [Aroma1997Core](https://minecraft.curseforge.com/projects/aroma1997core) by Aroma1997
@@ -62,7 +59,6 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Astral Sorcery](https://minecraft.curseforge.com/projects/astral-sorcery) by HellFirePvP
 * [AutoRegLib](https://minecraft.curseforge.com/projects/autoreglib) by Vazkii
 * [Baubles](https://minecraft.curseforge.com/projects/baubles) by Azanor
-* [Bed Patch](https://minecraft.curseforge.com/projects/bed-patch) by Mordenkainen3141
 * [Better Builder's Wands](https://minecraft.curseforge.com/projects/better-builders-wands) by Portablejim
 * [Better Than Mending](https://minecraft.curseforge.com/projects/better-than-mending) by legobmw99
 * [Blood Magic](https://minecraft.curseforge.com/projects/blood-magic) by WayOfTime
@@ -78,7 +74,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * Deadly Monsters ([custom build used](https://github.com/asanetargoss/deadly-monsters/releases)) ([original](https://minecraft.curseforge.com/projects/deadly-monsters) by RadexG)
 * [Dirt2Path](https://minecraft.curseforge.com/projects/dirt2path) by mallrat208
 * [DominionLib](https://github.com/asanetargoss/DominionLib) by asanetargoss (fork of mclib by mchorse)
-* [Embers](https://minecraft.curseforge.com/projects/embers) by elucent
+* Embers ([custom build used](https://github.com/asanetargoss/EmbersHcA)) ([original](https://minecraft.curseforge.com/projects/embers) by elucent)
 * [Ender Zoo](https://minecraft.curseforge.com/projects/ender-zoo) by CrazyPants
 * Ex Nihilo Omnia ([custom build used](https://github.com/asanetargoss/ExNihiloOmnia/releases)) ([original](https://minecraft.curseforge.com/projects/ex-nihilo-omnia) by Raven2396)
 * [ExpandedBonemeal](https://minecraft.curseforge.com/projects/expandedbonemeal) by josephcsible
@@ -131,7 +127,6 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Stuff A Sock In It](https://www.curseforge.com/minecraft/mc-mods/stuff-a-sock-in-it) by Darkhax
 * [Survival Tweaks](https://minecraft.curseforge.com/projects/survival-tweaks) by SoraZodia
 * [SwingThroughGrass](https://minecraft.curseforge.com/projects/swingthroughgrass) by exidex
-* [TamModized](https://minecraft.curseforge.com/projects/tammodized) by Tamaized
 * [TeleToro](https://minecraft.curseforge.com/projects/teletoro) by ToroCraft
 * [Thaumcraft](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1292130-thaumcraft-6-1-beta26-no-longer-being-developed) by Azanor
 * [The Spice of Life](https://minecraft.curseforge.com/projects/the-spice-of-life) by squeek502
@@ -139,7 +134,6 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Tough As Nails](https://minecraft.curseforge.com/projects/tough-as-nails) by Glitchfiend, Adubbz, and Forstride
 * [Unique Crops](https://minecraft.curseforge.com/projects/unique-crops) by bafomdad
 * [Village Box](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2639366-village-box-build-your-own-village-updated-8-15) by ckhbox
-* [VoidCraft](https://github.com/TehNut/VoidCraft) by Tamaized
 * [Waila Harvestability](https://minecraft.curseforge.com/projects/waila-harvestability) by squeek502
 * [Wawla - What Are We Looking At](https://minecraft.curseforge.com/projects/wawla-what-are-we-looking-at) by Darkhax and ProfMobius
 * [Webshooter](https://minecraft.curseforge.com/projects/webshooter) by josephcsible
