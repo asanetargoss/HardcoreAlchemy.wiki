@@ -1,6 +1,6 @@
-The Hardcore Alchemy modpack is a hardcore/magic/survival modpack. The guide to the pack is available here in the wiki, and is also craftable in-game with two pieces of dirt.
+The Hardcore Alchemy modpack is a hardcore/magic/survival modpack ([Content Warnings and Accessibility](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Content-Warnings)). The main guide to the pack is called, "The Traveling Alchemist;" it is available here in the wiki, and is also craftable in-game using early game materials. Crafting a shovel is strongly recommended.
 
-Not sure where to start? Check out the [Getting Started guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
+Not sure where to start? Check out the [Getting Started Guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
 
 Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and-hashes).
 
@@ -8,17 +8,16 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 - *(2022-05-22)* Released [Hardcore Alchemy modpack version 0.7.3](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3), a hotfix fixing a bug which could cause players to get stuck as a morph, and beginning to prepare the modpack for the FTB Launcher. Wondering what that means? More information is in the changelog!
 - *(2022-04-10)* Released [Hardcore Alchemy modpack version 0.7.2](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2), with a brand new health upgrade system, 0.7.2 Upgrade Guide, and various small improvements and fixes.
-- *(2022-01-07)* log4j security update: I have done security testing and have confirmed that the latest version of MultiMC is safe from the log4j vulnerability in Minecraft 1.10.2. However, Minecraft servers can still get hacked. If you are playing Hardcore Alchemy on a launcher other than MultiMC, or are attempting to run Hardcore Alchemy in multiplayer (not recommended), please [read this guide](https://asanetargoss.com/pages/log4j.md.html) to understand the security risks.
 
-Want to chat and keep up with updates? Check out the [Minecraft Forum thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments).
+[Previous Announcements and Chat](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments)
 
 ## Downloads and Hashes
 
 [Hardcore Alchemy Modpack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
-Not familiar with MultiMC, or need to troubleshoot pack setup? Check out the [Getting Started guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
-
-**Security warning:** If you are playing Hardcore Alchemy on a launcher other than MultiMC, or are attempting to run Hardcore Alchemy in multiplayer (not recommended), please [read this guide](https://asanetargoss.com/pages/log4j.md.html) to understand the security risks.
+- [Content Warnings and Accessibility](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Content-Warnings)
+- [Getting Started Guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started)
+- [Server Security Guide](https://asanetargoss.com/pages/log4j.md.html)
 
 ### SHA-256 Hashes
 
