@@ -1,4 +1,4 @@
-The Hardcore Alchemy modpack is a hardcore/magic/survival modpack ([Content Warnings and Accessibility](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Content-Warnings)). The main guide to the pack is called, "The Traveling Alchemist;" it is available here in the wiki, and is also craftable in-game using early game materials. Crafting a shovel is strongly recommended.
+The Hardcore Alchemy modpack is a hardcore/magic/survival modpack ([Content Warnings and Accessibility](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Content-Warnings-and-Accessibility)). The main guide to the pack is called, "The Traveling Alchemist;" it is available here in the wiki, and is also craftable in-game using early game materials. Crafting a shovel is strongly recommended.
 
 Not sure where to start? Check out the [Getting Started Guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
 
@@ -15,7 +15,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 [Hardcore Alchemy Modpack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
-- [Content Warnings and Accessibility](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Content-Warnings)
+- [Content Warnings and Accessibility](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Content-Warnings-and-Accessibility)
 - [Getting Started Guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started)
 - [Server Security Guide](https://asanetargoss.com/pages/log4j.md.html)
 

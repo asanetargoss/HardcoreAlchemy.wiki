@@ -1,4 +1,4 @@
-- [Content Warnings](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Content-Warnings)
+- [Content Warnings](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Content-Warnings-and-Accessibility)
 - [Server Security Guide](https://asanetargoss.com/pages/log4j.md.html)
 
 # Getting Started
