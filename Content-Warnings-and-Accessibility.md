@@ -5,7 +5,7 @@ This modpack is generally suitable for teens and adults. "Vanilla" is version 1.
 ## List of content warnings
 
 - Psychological horror (significant, content-dependent)
-- Glorification of violence (significant/non-graphic, content-dependent)
+- Violent themes (significant/non-graphic, content-dependent)
 - Blood and gore (cartoon, pervasive)
 - Magic themes (detailed, pervasive)
 - Religious themes (detailed, content-dependent)
