@@ -5,4 +5,3 @@ Please submit all bugs/crashes/suggestions to the Hardcore Alchemy issue tracker
 * Ex Nihilo silkworm infestation causes lag (Workaround: ensure the silkworms do not spread to too many neighboring trees. The lag will stop once all leaves are fully infested)
 * JEI overlaps with the Inventory Tweaks buttons when using alchemical chests (Workaround: Use the Inventory Tweaks sorting keybind, or use the JEI keybind to temporarily disable the JEI item list)
 * Ars Magica etherium routing and storage are not working properly (Workaround: Currently, you can still link the obelisk directly to the contraption you wish to power. The developer has also configured the crafting altar to not require etherium, so if the crafting recipe asks for etherium, simply flip the lever and the crafting process will continue.)
-* Embers item pipes cannot connect directly to the mod's item dropper (Workaround: Use a hopper in between them)

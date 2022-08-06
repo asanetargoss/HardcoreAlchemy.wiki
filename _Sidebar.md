@@ -20,8 +20,14 @@
 
 - [Curiosities](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Curiosities)
 
+**Guide**
+
 **Modpack Info**
 
 - [Getting Started](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started)
+
+- [Keybinding Primer](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Keybinding-Primer)
+
+- [JEI Primer](https://github.com/asanetargoss/HardcoreAlchemy/wiki/JEI-Primer)
 
 - [Known Issues](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Known-Issues)
