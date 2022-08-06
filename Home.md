@@ -6,7 +6,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
-- *(2022-05-22)* Released [Hardcore Alchemy modpack version 0.7.3](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3), a hotfix fixing a bug which could cause players to get stuck as a morph, and beginning to prepare the modpack for the FTB Launcher. Wondering what that means? More information is in the changelog!
+- *(2022-05-22)* Released [Hardcore Alchemy modpack version 0.7.3](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3), a hotfix fixing a bug which could cause players to get stuck as a morph.
 - *(2022-04-10)* Released [Hardcore Alchemy modpack version 0.7.2](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2), with a brand new health upgrade system, 0.7.2 Upgrade Guide, and various small improvements and fixes.
 
 [Previous Announcements and Chat](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments)
