@@ -25,24 +25,6 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 
 **Version 0.7.3** `6ececd4ff405d779a0cba4a6522aebf0ddd411861a481843e37bb16c8edd07fa`
 
-**Version 0.7.2** `e58299348f0a37244e6eba546c7ef163cc42cb58529317d086d98f2c29e8ddda`
-
-**Version 0.6.1** `719aaf83b92e3ef199af41d8e7103561e8d27ff7afc2f9135b3fcc725757fbeb`
-
-**Version 0.6.0** `370be39be3e9d38ff4c5cee42f76f0010cd11f156afe17fb9e4a6b0ea817f25b`
-
-**Version 0.5.0** `88500420325d7bc38113cbfdb056c35dec54e96bda2502f2a5d1f5f5b6d0906a`
-
-**Version 0.4.1** `56fd7bbf3889aab8958f5eca558094bbcc73a7ed45a7390e67503e6b72d8583f`
-
-**Version 0.4.0** `ef0c9f42f231d85d154bfc38cec857eb0523bbdf017b86f68fabcd8724d9a424`
-
-**Version 0.3.8** One of the following:
-- `9acafb8bca049c530f7a8224637d2e8808b015dad24c3e33cd63010a87c89489`
-- `2e617df8dc8df22973812eb121de3f5c2b6f44c8fe092fbaa6a0652f795bda60`
-
-**Version 0.3.7** `5efa6738cd47c4885df1d4aa79499a92616e546feeeeb640a2a21849cb19a66b`
-
 ## Mod List
 
 * [Ad Inferos](https://minecraft.curseforge.com/projects/ad-inferos) by superdextor
