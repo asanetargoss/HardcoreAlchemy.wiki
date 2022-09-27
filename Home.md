@@ -1,4 +1,37 @@
-The Hardcore Alchemy modpack is a hardcore/magic/survival modpack ([Content Warnings and Accessibility](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Content-Warnings-and-Accessibility)). The main guide to the pack is called, "The Traveling Alchemist;" it is available here in the wiki, and is also craftable in-game using early game materials. Crafting a shovel is strongly recommended.
+The Hardcore Alchemy modpack is a hardcore/magic/survival modpack.
+
+<details>
+<summary>
+<strong>🦋 What is Hardcore Alchemy?</strong>
+</summary>
+<br />
+
+**Hardcore as in Hardcore Mode (but you keep your world).**
+
+Hardcore Alchemy is a magic/survival modpack. You live as a shapeshifting mage in an unforgiving world. You are weak, and have additional survival needs like nutrition and thirst. You can use your morphing ability to avoid combat, but only for a limited time.
+
+When you die, you respawn elsewhere and are unlikely to find your old base again. But over time, you may accumulate resources and knowledge which stay with you.
+
+**Magic with consequences.**
+
+Become a powerful mage or get stuck as a chicken for the rest of your life. Accept the lifelong consequences of magic as it suits you. When you die, the negative effects of the magic you have acquired are erased, allowing you to forge a new path. However, most magic research persists across lives, so you do not have to grind research from scratch each time.
+
+A curated selection of magic mods are enhanced with custom-coded mechanics, adding additional tradeoffs.
+
+**Thoughtful survival.**
+
+In addition to nutrition and thirst, stone is harder, food will decay, and you will have reduced starting health that can be upgraded through various challenges. Overworld mobs usually cannot outrun you, but there is a wider variety of them, requiring additional resourcefulness and caution.
+
+A curated selection of survival and mob mods have been thoughtfully configured and modified to strike a balance of fairness and difficulty. Some survival mechanics have been custom-coded with this modpack in mind.
+
+**Play at your own pace.**
+
+Choose when you are ready to venture from the safety of your base. Mobs will not relentlessly dig through your base to get to you. You are not on a timer. And you will rarely be trapped in your base with nothing to do.
+
+A craftable in-game guidebook gives you guidance on how to survive and progress. Once you have the tools necessary for your survival, what you do next is up to you.
+</details>
+
+The main guide to the pack is called, "The Traveling Alchemist;" it is available here in the wiki, and is also craftable in-game using early game materials. Crafting a shovel is strongly recommended.
 
 Not sure where to start? Check out the [Getting Started Guide](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Getting-started).
 
