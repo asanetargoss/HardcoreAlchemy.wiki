@@ -6,6 +6,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2023-02-11)* I am pleased to announce that the Hardcore Alchemy modpack is now [also available on Modrinth](https://modrinth.com/modpack/hardcore-alchemy-modpack)! 0.8 update is in progress and will feature morphing improvements. More information in [this blog post](https://asanetargoss.com/pages/2023_modrinth_platform.md.html). 0.8 likely to be uploaded both here as a MultiMC instance, and on Modrinth. The MultiMC version is still first priority.
 - *(2022-05-22)* Released [Hardcore Alchemy modpack version 0.7.3](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3), a hotfix fixing a bug which could cause players to get stuck as a morph.
 - *(2022-04-10)* Released [Hardcore Alchemy modpack version 0.7.2](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2), with a brand new health upgrade system, 0.7.2 Upgrade Guide, and various small improvements and fixes.
 
