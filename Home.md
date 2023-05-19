@@ -1,9 +1,11 @@
+<!-- vim: set fdm=marker: -->
 The Hardcore Alchemy modpack is a hardcore/magic/survival modpack.
 
 <details>
 <summary>
 <strong>🦋 What is Hardcore Alchemy?</strong>
 </summary>
+<!-- {{{ -->
 <br />
 
 **Hardcore as in Hardcore Mode (but you keep your world).**
@@ -29,6 +31,7 @@ A curated selection of survival and mob mods have been thoughtfully configured a
 Choose when you are ready to venture from the safety of your base. Mobs will not relentlessly dig through your base to get to you. You are not on a timer. And you will rarely be trapped in your base with nothing to do.
 
 A craftable in-game guidebook gives you guidance on how to survive and progress. Once you have the tools necessary for your survival, what you do next is up to you.
+<!-- }}} -->
 </details>
 
 The main guide to the pack is called, "The Traveling Alchemist;" it is available here in the wiki, and is also craftable in-game using early game materials. Crafting a shovel is strongly recommended.
@@ -39,6 +42,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2023-05-28)* Released [Hardcore Alchemy modpack version 0.8.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.1), with the Seal of Form, new morphing mechanic, timefrozen recipe fix, and combat damage rebalance.
 - *(2023-02-11)* I am pleased to announce that the Hardcore Alchemy modpack is now [also available on Modrinth](https://modrinth.com/modpack/hardcore-alchemy-modpack)! 0.8 update is in progress and will feature morphing improvements. More information in [this blog post](https://asanetargoss.com/pages/2023_modrinth_platform.md.html). 0.8 likely to be uploaded both here as a MultiMC instance, and on Modrinth. The MultiMC version is still first priority.
 - *(2022-05-22)* Released [Hardcore Alchemy modpack version 0.7.3](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3), a hotfix fixing a bug which could cause players to get stuck as a morph.
 - *(2022-04-10)* Released [Hardcore Alchemy modpack version 0.7.2](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2), with a brand new health upgrade system, 0.7.2 Upgrade Guide, and various small improvements and fixes.
@@ -56,6 +60,8 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 ### SHA-256 Hashes
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
+
+**Version 0.8.1** TBD
 
 **Version 0.7.3** `6ececd4ff405d779a0cba4a6522aebf0ddd411861a481843e37bb16c8edd07fa`
 
