@@ -28,8 +28,8 @@ There has also been a rebalancing of combat damage. Players now deal more agains
 - Add Seal of Form, an item that stores knowledge of a morph. The seal is craftable via enchanting, and can rarely be found in loot chests
 - Added a brand new mechanic, allowing for a player to use a Seal of Form to stay in a morph for longer without getting stuck that way (up to 10 times longer), at the cost of having to backtrack in order to demorph. Players morphed in this way will also be affected by the instinct mechanic.
 - The timefrozen crafting recipe has been fixed
-    Oops! I changed the recipe at the last minute before the 0.7.2 release, and it turns out that the timefrozen mechanic was unobtainable. So, let's introduce the feature again...
-    Hardcore Alchemy has a new timefreeze crafting mechanic. Nearly any item can be timefrozen. Timefrozen food will to stop decaying, and clocks to freeze in place. You can un-timefreeze an item easily.
+    - Oops! I changed the recipe at the last minute before the 0.7.2 release, and it turns out that the timefrozen mechanic was unobtainable. So, let's introduce the feature again...
+    - Hardcore Alchemy has a new timefreeze crafting mechanic. Nearly any item can be timefrozen. Timefrozen food will to stop decaying, and clocks to freeze in place. You can un-timefreeze an item easily.
 - The experience points-based leveling system has been removed, in favor of a new system where the player gets better at fighting mobs they attack more often.
     - In the previous system, players became stronger against mobs as they gained more experience points. Now, players do more damage against mobs they have the morph for. The attack difference is greater at higher difficulty levels.
     - In the previous system, the player would gain a defense bonus against mobs depending on how high their level was compared to the mob. Now, the player's defense is no longer affected by their combat history, making armor more useful.
@@ -46,5 +46,5 @@ There has also been a rebalancing of combat damage. Players now deal more agains
 - Fixed greatwood planks not making the correct bookshelf type
 - Fixed some `en_US` localization bugs
 - Harvestcraft saplings and paperbark wood can no longer be extracted from a transmutation table
-- Fix the player not being able to acquire morphs of non-human mobs from Meme in a Bottle. In a previous update, they were made ineligible for incrementing the max humanity bonus, but it was not clear at the time that you couldn't morph into them.
+- Fixed the player not being able to acquire morphs of non-human mobs from Meme in a Bottle. In a previous update, they were made ineligible for incrementing the max humanity bonus, but it was not clear at the time that you couldn't morph into them.
 - The guidebook has been improved, and a new 0.8.1 upgrade guide has been added for players upgrading from older versions
