@@ -10,19 +10,13 @@ The Hardcore Alchemy modpack is a hardcore/magic/survival modpack.
 
 **Hardcore as in Hardcore Mode (but you keep your world).**
 
-Hardcore Alchemy is a magic/survival modpack. You live as a shapeshifting mage in an unforgiving world. You are weak, and have additional survival needs like nutrition and thirst. You can use your morphing ability to avoid combat, but only for a limited time.
+In Hardcore Alchemy, you live as a shapeshifting mage in an unforgiving world. You can use your morphing ability to avoid combat, but only for a limited time. When you die, you respawn elsewhere and are unlikely to find your old base again. But over time, you may accumulate resources or magic research which stay with you.
 
-When you die, you respawn elsewhere and are unlikely to find your old base again. But over time, you may accumulate resources and knowledge which stay with you.
-
-**Magic with consequences.**
-
-Become a powerful mage or get stuck as a chicken for the rest of your life. Accept the lifelong consequences of magic as it suits you. When you die, the negative effects of the magic you have acquired are erased, allowing you to forge a new path. However, most magic research persists across lives, so you do not have to grind research from scratch each time.
-
-A curated selection of magic mods are enhanced with custom-coded mechanics, adding additional tradeoffs.
+Become a powerful mage or get stuck as a chicken for the rest of your life. When you die, the negative effects of the magic you have acquired are erased, allowing you to forge a new path. A curated selection of magic mods are enhanced with custom-coded mechanics, adding additional tradeoffs.
 
 **Thoughtful survival.**
 
-In addition to nutrition and thirst, stone is harder, food will decay, and you will have reduced starting health that can be upgraded through various challenges. Overworld mobs usually cannot outrun you, but there is a wider variety of them, requiring additional resourcefulness and caution.
+You are weak, and have additional survival needs like nutrition and thirst. Stone is harder, food will decay, and you will have reduced starting health that can be upgraded through various challenges.
 
 A curated selection of survival and mob mods have been thoughtfully configured and modified to strike a balance of fairness and difficulty. Some survival mechanics have been custom-coded with this modpack in mind.
 
@@ -30,7 +24,7 @@ A curated selection of survival and mob mods have been thoughtfully configured a
 
 Choose when you are ready to venture from the safety of your base. Mobs will not relentlessly dig through your base to get to you. You are not on a timer. And you will rarely be trapped in your base with nothing to do.
 
-A craftable in-game guidebook gives you guidance on how to survive and progress. Once you have the tools necessary for your survival, what you do next is up to you.
+A craftable in-game guidebook, "The Traveling Alchemist," gives you guidance on how to survive and progress. Once you have the tools necessary for your survival, what you do next is up to you.
 <!-- }}} -->
 </details>
 
