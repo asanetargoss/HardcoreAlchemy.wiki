@@ -10,15 +10,17 @@
 
 - [Settling In](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Settling-In)
 
-- [Friends and Foes](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Friends-And-Foes)
+- [Death](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Death)
 
-- [The Nether](https://github.com/asanetargoss/HardcoreAlchemy/wiki/The-Nether)
+- [Friends and Foes](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Friends-And-Foes)
 
 - [Exploring the Arcane](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Exploring-The-Arcane)
 
 - [A Calculated Risk](https://github.com/asanetargoss/HardcoreAlchemy/wiki/A-Calculated-Risk)
 
 - [Curiosities](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Curiosities)
+
+- [An Alchemist's Gamble](https://github.com/asanetargoss/HardcoreAlchemy/wiki/An-Alchemists-Gamble)
 
 **Modpack Info**
 
