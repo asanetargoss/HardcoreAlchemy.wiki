@@ -1,6 +1,6 @@
 ## Incantations
 
-hardcorealchemy.guide.incantation.intro.1=You have the gift of magic, and this gift comes with responsibilities. Do not needlessly shout in ALL CAPS, or you may risk invoking some power that you did not intend to.
+You have the gift of magic, and this gift comes with responsibilities. Do not needlessly shout in ALL CAPS, or you may risk invoking some power that you did not intend to.
 
 ## Incantation: Change
 
