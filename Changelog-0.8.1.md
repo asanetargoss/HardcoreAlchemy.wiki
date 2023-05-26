@@ -1,5 +1,4 @@
 ## Hardcore Alchemy Changelog Highlights (0.8.1)
-
 It's been a long time coming, bug the 0.8.1 release is finally here!
 
 By far the most notable mechanic of this release is the Seal of Form, a new way to store and make use of your morphing abilities. In addition to looking cool, the Seal of Form lets you store and transfer morphs, and can be rarely found in some loot chests. With some advanced alchemical manipulation, it is possible to leverage this new resource to be able to stay in a morph for up to 10 times longer without getting stuck that way, but this ability does not come without risks. This is a new mechanic, subject to bugfixing and rebalancing depending on feedback.
@@ -48,3 +47,4 @@ There has also been a rebalancing of combat damage. Players now deal more agains
 - Harvestcraft saplings and paperbark wood can no longer be extracted from a transmutation table
 - Fixed the player not being able to acquire morphs of non-human mobs from Meme in a Bottle. In a previous update, they were made ineligible for incrementing the max humanity bonus, but it was not clear at the time that you couldn't morph into them.
 - The guidebook has been improved, and a new 0.8.1 upgrade guide has been added for players upgrading from older versions
+- Reduced starting inventory clutter
