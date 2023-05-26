@@ -36,7 +36,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
-- *(2023-05-28)* Released [Hardcore Alchemy modpack version 0.8.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.1), with the Seal of Form, new morphing mechanic, timefrozen recipe fix, and combat damage rebalance.
+- *(TBD)* Released [Hardcore Alchemy modpack version 0.8.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.1), with the Seal of Form, new morphing mechanic, timefrozen recipe fix, and combat damage rebalance.
 - *(2023-02-11)* I am pleased to announce that the Hardcore Alchemy modpack is now [also available on Modrinth](https://modrinth.com/modpack/hardcore-alchemy-modpack)! 0.8 update is in progress and will feature morphing improvements. More information in [this blog post](https://asanetargoss.com/pages/2023_modrinth_platform.md.html). 0.8 likely to be uploaded both here as a MultiMC instance, and on Modrinth. The MultiMC version is still first priority.
 - *(2022-05-22)* Released [Hardcore Alchemy modpack version 0.7.3](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3), a hotfix fixing a bug which could cause players to get stuck as a morph.
 - *(2022-04-10)* Released [Hardcore Alchemy modpack version 0.7.2](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2), with a brand new health upgrade system, 0.7.2 Upgrade Guide, and various small improvements and fixes.
@@ -55,7 +55,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
 
-**Version 0.8.1** TBD
+**Version 0.8.1** `bd812490abfee75723c43c3b2af959f20ae29895364eec6f3a74ffac44188dab`
 
 **Version 0.7.3** `6ececd4ff405d779a0cba4a6522aebf0ddd411861a481843e37bb16c8edd07fa`
 
