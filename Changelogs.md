@@ -1,3 +1,5 @@
+* [0.8.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.1)
+* [0.7.3](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3)
 * [0.7.2](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2)
 * [0.7.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.1)
 * [0.7.0](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.0)
