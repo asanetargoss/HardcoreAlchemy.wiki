@@ -61,6 +61,12 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 
 ## Mod List
 
+<details>
+<summary>
+<strong>Mod list, links, and author credits</strong>
+</summary>
+<!-- {{{ -->
+
 * [Ad Inferos](https://minecraft.curseforge.com/projects/ad-inferos) by superdextor
 * [Alchemic Ash](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2631666-alchemic-ash-2-4-alchemy-automation-flight-magic) by Levi_Kornelsen
 * Alchemic Patch by asanetargoss
@@ -153,3 +159,6 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Wawla - What Are We Looking At](https://minecraft.curseforge.com/projects/wawla-what-are-we-looking-at) by Darkhax and ProfMobius
 * [Webshooter](https://minecraft.curseforge.com/projects/webshooter) by josephcsible
 * [WTP - What's This Pack](https://minecraft.curseforge.com/projects/wtp-whats-this-pack) by Robosphinx
+
+<!-- }}} -->
+</details>
