@@ -36,6 +36,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2023-12-22)* Security hotfix 0.8.2 release. Changelog TBD.
 - *(2023-07-29)* There is a new report of a modded server exploit affecting versions 1.7.10 through 1.12.2 . There are currently conflicting claims of how to fix the issue, and at this time I am not able to verify that either suggested fix is adequate or safe for 1.10.2 . At this time, I strongly advise that Hardcore Alchemy players do not play multiplayer until I confirm the issue is fixed.
 - *(2023-05-26)* Released [Hardcore Alchemy modpack version 0.8.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.1), with the Seal of Form, new morphing mechanic, timefrozen recipe fix, and combat damage rebalance.
 - *(2023-02-11)* I am pleased to announce that the Hardcore Alchemy modpack is now [also available on Modrinth](https://modrinth.com/modpack/hardcore-alchemy-modpack)! 0.8 update is in progress and will feature morphing improvements. More information in [this blog post](https://asanetargoss.com/pages/2023_modrinth_platform.md.html). 0.8 likely to be uploaded both here as a MultiMC instance, and on Modrinth. The MultiMC version is still first priority.
@@ -46,7 +47,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Downloads and Hashes
 
-**Server Security Warning:** There is a new report of a modded server exploit affecting versions 1.7.10 through 1.12.2 . There are currently conflicting claims of how to fix the issue. At this time I am not able to verify that either suggested fix is adequate or safe for the Hardcore Alchemy modpack, or 1.10.2 more generally. At this time, I strongly advise that Hardcore Alchemy players do not play multiplayer until I personally confirm the issue is fixed.
+**Server Security Warning:** If you are thinking of running the Hardcore Alchemy modpack in multiplayer, my advice to you is: Please don't! However, if you attempt to do so anyway, please upgrade to 0.8.2 or later and read [this server security guide](https://asanetargoss.com/pages/log4j.md.html). A 0.8.2 changelog will be added later.
 
 [Hardcore Alchemy Modpack Downloads](http://www.mediafire.com/folder/40lrsu9bnra03/Hardcore_Alchemy_Modpack)
 
@@ -56,6 +57,8 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 ### SHA-256 Hashes
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
+
+**Version 0.8.2** `90733232223861c11d2e5c1c6c56b262b6f6bd50d09cf17d7267db0f5c75c6ae`
 
 **Version 0.8.1** `bd812490abfee75723c43c3b2af959f20ae29895364eec6f3a74ffac44188dab`
 
