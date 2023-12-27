@@ -1,3 +1,4 @@
+* [0.8.2 - Security Hotfix](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.2)
 * [0.8.1 - An Alchemist's Gamble](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.1)
 * [0.7.3 - Inhumanity Hotfix](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3)
 * [0.7.2 - Warming Heart](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2)
