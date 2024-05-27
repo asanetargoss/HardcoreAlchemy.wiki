@@ -36,6 +36,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2024-05-26)* Released [Hardcore Alchemy mod suite version 0.8.3](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/v0.8.3), which includes a fix for Blood Magic rituals stopping on owner relog.
 - *(2023-12-22)* Security hotfix 0.8.2 release. [Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.2).
 - *(2023-07-29)* There is a new report of a modded server exploit. There are currently conflicting claims of how to fix the issue, and at this time I am not able to verify that either suggested fix is adequate or safe for the modpack. At this time, I strongly advise that Hardcore Alchemy players do not play multiplayer until I confirm the issue is fixed. **Correction:** A previous version of this announcement stated the exploit was specific to certain Minecraft versions. It was actually a version-independent bug with certain mods, and does not affect vanilla.
 - *(2023-05-26)* Released [Hardcore Alchemy modpack version 0.8.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.1), with the Seal of Form, new morphing mechanic, timefrozen recipe fix, and combat damage rebalance.
