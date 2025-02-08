@@ -36,13 +36,9 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2025-02-08)* Released [Hardcore Alchemy modpack version 0.8.4](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.4), which adds missing potion recipes (finally) and various magic integrations.
 - *(2024-05-26)* Released [Hardcore Alchemy mod suite version 0.8.3](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/v0.8.3), which includes a fix for Blood Magic rituals stopping on owner relog.
 - *(2023-12-22)* Security hotfix 0.8.2 release. [Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.2).
-- *(2023-07-29)* There is a new report of a modded server exploit. There are currently conflicting claims of how to fix the issue, and at this time I am not able to verify that either suggested fix is adequate or safe for the modpack. At this time, I strongly advise that Hardcore Alchemy players do not play multiplayer until I confirm the issue is fixed. **Correction:** A previous version of this announcement stated the exploit was specific to certain Minecraft versions. It was actually a version-independent bug with certain mods, and does not affect vanilla.
-- *(2023-05-26)* Released [Hardcore Alchemy modpack version 0.8.1](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.1), with the Seal of Form, new morphing mechanic, timefrozen recipe fix, and combat damage rebalance.
-- *(2023-02-11)* I am pleased to announce that the Hardcore Alchemy modpack is now [also available on Modrinth](https://modrinth.com/modpack/hardcore-alchemy-modpack)! 0.8 update is in progress and will feature morphing improvements. More information in [this blog post](https://asanetargoss.com/pages/2023_modrinth_platform.md.html). 0.8 likely to be uploaded both here as a MultiMC instance, and on Modrinth. The MultiMC version is still first priority.
-- *(2022-05-22)* Released [Hardcore Alchemy modpack version 0.7.3](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.3), a hotfix fixing a bug which could cause players to get stuck as a morph.
-- *(2022-04-10)* Released [Hardcore Alchemy modpack version 0.7.2](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.7.2), with a brand new health upgrade system, 0.7.2 Upgrade Guide, and various small improvements and fixes.
 
 [Previous Announcements and Chat](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2900247-hardcore-alchemy-0-3-10-aquatic-adjustments)
 
@@ -59,11 +55,9 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
 
+**Version 0.8.4** `64136eb8406dfeed2e2fa28f4f842d3c18fc392556a48900c31a8194dd1f9748`
+
 **Version 0.8.2** `90733232223861c11d2e5c1c6c56b262b6f6bd50d09cf17d7267db0f5c75c6ae`
-
-**Version 0.8.1** `bd812490abfee75723c43c3b2af959f20ae29895364eec6f3a74ffac44188dab`
-
-**Version 0.7.3** `6ececd4ff405d779a0cba4a6522aebf0ddd411861a481843e37bb16c8edd07fa`
 
 ## Mod List
 
@@ -89,6 +83,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Better Builder's Wands](https://minecraft.curseforge.com/projects/better-builders-wands) by Portablejim
 * [Better Than Mending](https://minecraft.curseforge.com/projects/better-than-mending) by legobmw99
 * [Blood Magic](https://minecraft.curseforge.com/projects/blood-magic) by WayOfTime
+* [Blood Magic Plus](https://www.curseforge.com/minecraft/mc-mods/blood-magic-plus) by Invadrmonky
 * [Bloodmoon](https://minecraft.curseforge.com/projects/bloodmoon) by Lumien
 * [Bonemealable babies](https://minecraft.curseforge.com/projects/bonemealable-babies) by Xbony2
 * [Born in a Barn](https://minecraft.curseforge.com/projects/born-in-a-barn) by Spieger
@@ -97,7 +92,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [ColorUtility](https://minecraft.curseforge.com/projects/colorutility) by Axer
 * [CompatLayer](https://minecraft.curseforge.com/projects/compatlayer) by McJty
 * [Cooking for Blockheads](https://minecraft.curseforge.com/projects/cooking-for-blockheads) by BlayTheNinth
-* [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) by jaredlll08
+* CraftTweaker ([custom build used](https://github.com/asanetargoss/CraftTweaker/tree/legacy_hca)) ([original](https://minecraft.curseforge.com/projects/crafttweaker) by jaredlll08 and Stan Hebben)
 * Deadly Monsters ([custom build used](https://github.com/asanetargoss/deadly-monsters/releases)) ([original](https://minecraft.curseforge.com/projects/deadly-monsters) by RadexG)
 * [Dirt2Path](https://minecraft.curseforge.com/projects/dirt2path) by mallrat208
 * [DominionLib](https://github.com/asanetargoss/DominionLib) by asanetargoss (fork of mclib by mchorse)
@@ -124,6 +119,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Jon's Useless Mod](https://minecraft.curseforge.com/projects/jons-useless-mod) by Jon
 * [Just Enough HarvestCraft (JEHC)](https://minecraft.curseforge.com/projects/just-enough-harvestcraft) by mrAppleXZ
 * [Just Enough Items (JEI)](https://minecraft.curseforge.com/projects/just-enough-items-jei) by mezz
+* [Just Enough Magiculture](https://www.curseforge.com/minecraft/mc-mods/just-enough-magiculture) by Invadrmonky
 * [Just Enough Resources](https://minecraft.curseforge.com/projects/just-enough-resources-jer) by Way2muchnoise
 * Keyboard Wizard ([custom build used](https://github.com/asanetargoss/Keyboard-Wizard)) ([original](https://github.com/MrNerdy42/Keyboard-Wizard/releases/tag/1.5) by mrnerdy42)
 * Kill it With Fire by asanetargoss

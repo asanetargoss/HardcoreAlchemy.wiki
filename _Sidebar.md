@@ -14,6 +14,8 @@
 
 - [Friends and Foes](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Friends-And-Foes)
 
+- [Conveniences](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Conveniences)
+
 - [Exploring the Arcane](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Exploring-The-Arcane)
 
 - [A Calculated Risk](https://github.com/asanetargoss/HardcoreAlchemy/wiki/A-Calculated-Risk)
