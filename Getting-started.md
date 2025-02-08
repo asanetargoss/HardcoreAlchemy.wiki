@@ -33,6 +33,7 @@ Hardcore Alchemy is a somewhat lightweight 1.10.2 modpack with just under 100 mo
     - Note: If your computer is *always* using your dedicated graphics card, you don't have to configure graphics for MultiMC
     - **Wrapper command:** A wrapper command can make Minecraft always use your dedicated GPU. You can change this in MultiMC's global settings or the instance settings
         - The following wrapper command works for **Nvidia Optimus:** `sh -c "export __NV_PRIME_RENDER_OFFLOAD=1; export __GLX_VENDOR_LIBRARY_NAME=\"nvidia\"; export __VK_LAYER_NV_optimus=\"NVIDIA_only\"; exec $INST_JAVA \"$@\""`
+        - The following wrapper command works for **AMD Radeon:** `sh -c "export DRI_PRIME=1; exec $INST_JAVA \"$@\""`
     - **.desktop file:** The .desktop file format supports `PrefersNonDefaultGPU=true`, which can be used to make a `multimc.desktop` file run MultiMC with the dedicated GPU.
 
 ## Troubleshooting framerate
