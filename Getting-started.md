@@ -5,7 +5,7 @@
 
 This is a guide that will help you get started with Hardcore Alchemy before you are running the game.
 
-Hardcore Alchemy is a somewhat lightweight 1.10.2 modpack with just under 100 mods. It is pre-configured to launch with 2.3GB RAM and various performance optimizations, and takes between 1-5 minutes to launch (roughly half the load time of Age of Engineering). The minimum allocation required to launch the pack semi-reliably is about 1.8GB.
+Hardcore Alchemy is a somewhat lightweight 1.10.2 modpack with just over 100 mods. It is pre-configured to launch with 2.3GB RAM and various performance optimizations, and takes between 1-5 minutes to launch (roughly half the load time of Age of Engineering). The minimum allocation required to launch the pack semi-reliably is about 1.8GB.
 
 ## Modpack Installation/Upgrade Guide
 
