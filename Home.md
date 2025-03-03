@@ -107,12 +107,13 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Fast Leaf Decay](https://www.curseforge.com/minecraft/mc-mods/fast-leaf-decay) by Olafski
 * [FoamFix](http://asie.pl/) by asiekierka
 * [Guide-API](https://www.curseforge.com/minecraft/mc-mods/guide-api) by TehNut
+* [Hardcore Alchemy Capstone](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
 * [Hardcore Alchemy Core](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
-* [Hardcore Alchemy Tweaks](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
 * [Hardcore Alchemy Creatures](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
 * [Hardcore Alchemy Magic](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
+* [Hardcore Alchemy LibA3](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
 * [Hardcore Alchemy Survival](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
-* [Hardcore Alchemy Modpack mod](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
+* [Hardcore Alchemy Tweaks](https://github.com/asanetargoss/HardcoreAlchemy/) by asanetargoss
 * [Hwyla](https://www.curseforge.com/minecraft/mc-mods/hwyla) by TehNut
 * Iberia ([custom build used](https://github.com/asanetargoss/iberia/releases)) ([original](https://www.curseforge.com/minecraft/mc-mods/iberia) by gibraltarMC)
 * [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks) by Kobata
