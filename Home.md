@@ -36,6 +36,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2026-01-19)* It has come to my attention that, in the latest update, recipes can sometimes break, i.e. you look up the recipe in JEI but it doesn't work when you put it in the crafting table. Closing and re-opening the game seemed to fix this, so that's a workaround you can try for now. I think this is caused by re-loading the world and only applies to custom CraftTweaker recipes, like the Elevator recipe.
 - *(2025-02-08)* Released [Hardcore Alchemy modpack version 0.8.4](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.4), which adds missing potion recipes (finally) and various magic integrations.
 - *(2024-05-26)* Released [Hardcore Alchemy mod suite version 0.8.3](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/v0.8.3), which includes a fix for Blood Magic rituals stopping on owner relog.
 - *(2023-12-22)* Security hotfix 0.8.2 release. [Changelog here](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.2).
