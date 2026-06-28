@@ -1,3 +1,4 @@
+* [0.8.5 - FLINT AND STEEL](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.5)
 * [0.8.4 - Literally Alchemy](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.4)
 * [0.8.2 - Security Hotfix](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.2)
 * [0.8.1 - An Alchemist's Gamble](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.1)

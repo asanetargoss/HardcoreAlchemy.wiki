@@ -36,6 +36,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2026-06-28)* Released [Hardcore Alchemy modpack version 0.8.5](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.5), which adds new heart upgrades with tradeoffs, and fixes Cooking for Blockheads not preserving dietary restrictions.
 - *(2026-01-25)* I have had no luck so far reproducing my own bug. If you encounter this and are able to obtain your logs for the given session before you restart the game, it could be helpful (particularly `instances/Hardcore Alchemy [latest version]/minecraft/minetweaker.log` and `instances/Hardcore Alchemy [latest version]/minecraft/logs/fml-client-latest.log`)
 - *(2026-01-19)* It has come to my attention that, in the latest update, recipes can sometimes break, i.e. you look up the recipe in JEI but it doesn't work when you put it in the crafting table. Closing and re-opening the game seemed to fix this, so that's a workaround you can try for now. I think this is caused by re-loading the world and only applies to custom CraftTweaker recipes, like the Elevator recipe.
 - *(2025-02-08)* Released [Hardcore Alchemy modpack version 0.8.4](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.4), which adds missing potion recipes (finally) and various magic integrations.
@@ -56,6 +57,8 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 ### SHA-256 Hashes
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
+
+**Version 0.8.5** `ae642b434d36f66beccf6682aabc9a20f981d7080d3b5d1d35b6d18ce913ee5e`
 
 **Version 0.8.4** `64136eb8406dfeed2e2fa28f4f842d3c18fc392556a48900c31a8194dd1f9748`
 
@@ -119,7 +122,7 @@ You can use these to verify your modpack ZIP file has not been corrupted or tamp
 * [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks) by Kobata
 * [Iron Backpacks](https://www.curseforge.com/minecraft/mc-mods/iron-backpacks) by gr8pefish
 * [Item Scroller](https://www.curseforge.com/minecraft/mc-mods/item-scroller) by masa
-* [Jon's Useless Mod](https://www.curseforge.com/minecraft/mc-mods/jons-useless-mod) by Jon
+* Jon's Useless Mod ([custom build used](https://github.com/asanetargoss/Jons-Useless-Mod/)) ([original](https://www.curseforge.com/minecraft/mc-mods/jons-useless-mod) by Jon)
 * [Just Enough HarvestCraft (JEHC)](https://www.curseforge.com/minecraft/mc-mods/just-enough-harvestcraft) by mrAppleXZ
 * [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/just-enough-items-jei) by mezz
 * [Just Enough Magiculture](https://www.curseforge.com/minecraft/mc-mods/just-enough-magiculture) by Invadrmonky
