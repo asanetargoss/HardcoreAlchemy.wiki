@@ -16,7 +16,7 @@ Become a powerful mage or get stuck as a chicken for the rest of your life. When
 
 **Thoughtful survival.**
 
-You are weak, and have additional survival needs like nutrition and thirst. Stone is harder, food will decay, and you will have reduced starting health that can be upgraded through various challenges.
+You are weak, and have additional survival needs like nutrition and thirst. Stone is harder, food will decay, and you will have reduced starting health that can be upgraded through various challenges... or sacrificed.
 
 A curated selection of survival and mob mods have been thoughtfully configured and modified to strike a balance of fairness and difficulty. Some survival mechanics have been custom-coded with this modpack in mind.
 
