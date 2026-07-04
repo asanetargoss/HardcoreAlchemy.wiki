@@ -36,6 +36,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2026-07-04)* Released [Hardcore Alchemy mod suite version 0.8.6](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/v0.8.6), fixing a sadly longstanding bug where permanently morphed players were often missing dietary restrictions and related settings. This version also fixes the Fallen Mount from Ender Zoo sometimes attacking morphed players.
 - *(2026-06-28)* Released [Hardcore Alchemy modpack version 0.8.5](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.5), which adds new heart upgrades with tradeoffs, and fixes Cooking for Blockheads not preserving dietary restrictions.
 - *(2026-01-25)* I have had no luck so far reproducing my own bug. If you encounter this and are able to obtain your logs for the given session before you restart the game, it could be helpful (particularly `instances/Hardcore Alchemy [latest version]/minecraft/minetweaker.log` and `instances/Hardcore Alchemy [latest version]/minecraft/logs/fml-client-latest.log`)
 - *(2026-01-19)* It has come to my attention that, in the latest update, recipes can sometimes break, i.e. you look up the recipe in JEI but it doesn't work when you put it in the crafting table. Closing and re-opening the game seemed to fix this, so that's a workaround you can try for now. I think this is caused by re-loading the world and only applies to custom CraftTweaker recipes, like the Elevator recipe.
