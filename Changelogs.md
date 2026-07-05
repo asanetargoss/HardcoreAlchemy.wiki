@@ -1,3 +1,4 @@
+* [0.8.7 - Morph diet needs fix](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.7)
 * [0.8.5 - FLINT AND STEEL](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.5)
 * [0.8.4 - Literally Alchemy](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.4)
 * [0.8.2 - Security Hotfix](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.2)

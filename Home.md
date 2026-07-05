@@ -36,6 +36,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2026-07-04)* Released [Hardcore Alchemy modpack version 0.8.7](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.7), fixing the same morph-related bugs in the mod suite.
 - *(2026-07-04)* Released [Hardcore Alchemy mod suite version 0.8.6](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/v0.8.6), fixing a sadly longstanding bug where permanently morphed players were often missing dietary restrictions and related settings. This version also fixes the Fallen Mount from Ender Zoo sometimes attacking morphed players.
 - *(2026-06-28)* Released [Hardcore Alchemy modpack version 0.8.5](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.5), which adds new heart upgrades with tradeoffs, and fixes Cooking for Blockheads not preserving dietary restrictions.
 - *(2026-01-25)* I have had no luck so far reproducing my own bug. If you encounter this and are able to obtain your logs for the given session before you restart the game, it could be helpful (particularly `instances/Hardcore Alchemy [latest version]/minecraft/minetweaker.log` and `instances/Hardcore Alchemy [latest version]/minecraft/logs/fml-client-latest.log`)
@@ -58,6 +59,8 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 ### SHA-256 Hashes
 
 You can use these to verify your modpack ZIP file has not been corrupted or tampered with.
+
+**Version 0.8.7** `d6f2428b6154b8975063a1d17aea8077e944dd78ed1d40fbd9413e5527beed41`
 
 **Version 0.8.5** `ae642b434d36f66beccf6682aabc9a20f981d7080d3b5d1d35b6d18ce913ee5e`
 
