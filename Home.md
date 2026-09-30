@@ -36,6 +36,7 @@ Familiar with MultiMC? [Get the latest the modpack instance here](#downloads-and
 
 ## Announcements
 
+- *(2026-09-30)* Released [Hardcore Alchemy mod suite version 0.9.0](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/v0.9.0), with a couple fixes to permamorph debuffs, including using high magic when not supposed to
 - *(2026-07-04)* Released [Hardcore Alchemy modpack version 0.8.7](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.7), fixing the same morph-related bugs in the mod suite.
 - *(2026-07-04)* Released [Hardcore Alchemy mod suite version 0.8.6](https://github.com/asanetargoss/HardcoreAlchemy/releases/tag/v0.8.6), fixing a sadly longstanding bug where permanently morphed players were often missing dietary restrictions and related settings. This version also fixes the Fallen Mount from Ender Zoo sometimes attacking morphed players.
 - *(2026-06-28)* Released [Hardcore Alchemy modpack version 0.8.5](https://github.com/asanetargoss/HardcoreAlchemy/wiki/Changelog-0.8.5), which adds new heart upgrades with tradeoffs, and fixes Cooking for Blockheads not preserving dietary restrictions.
